@@ -1,0 +1,62 @@
+{
+  "schema": "behost-public-documents-v1",
+  "published_on": "2026-12-11",
+  "files": [
+    {
+      "name": "Facturación Be Cloud · Manual v1.28.66",
+      "filename": "Facturacion_Be_Cloud_Manual_Usuario_v1.28.66.pdf",
+      "path": "documentos/facturacion-be-cloud/v1.28.66/Facturacion_Be_Cloud_Manual_Usuario_v1.28.66.pdf",
+      "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/facturacion-be-cloud/v1.28.66/Facturacion_Be_Cloud_Manual_Usuario_v1.28.66.pdf",
+      "bytes": 346250,
+      "sha256": "a9a8fba93b0974bec38f24ee3bf26ec8a41aaa8fd1f49ecd0c31d4466d859d39"
+    },
+    {
+      "name": "Evento Be · Presentación",
+      "filename": "Evento-Be-Presentacion-Comercial.pdf",
+      "path": "documentos/evento-be/v249/Evento-Be-Presentacion-Comercial.pdf",
+      "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/evento-be/v249/Evento-Be-Presentacion-Comercial.pdf",
+      "bytes": 2122275,
+      "sha256": "9d420edb841b7b9efdc853d9e06d47eddc433e98247dedc4a8bec710333a9582"
+    },
+    {
+      "name": "Evento Be · Manual v249",
+      "filename": "Evento-Be-Manual-de-Usuario-v249.pdf",
+      "path": "documentos/evento-be/v249/Evento-Be-Manual-de-Usuario-v249.pdf",
+      "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/evento-be/v249/Evento-Be-Manual-de-Usuario-v249.pdf",
+      "bytes": 3738781,
+      "sha256": "87497106f498a3959cfa38a6cc0343e743f92ae64ad88d2e72ae1ede08d42865"
+    },
+    {
+      "name": "Facturación Be Cloud · Presentación",
+      "filename": "Facturacion_Be_Cloud_Presentacion_2_paginas.pdf",
+      "path": "documentos/facturacion-be-cloud/v1.28.66/Facturacion_Be_Cloud_Presentacion_2_paginas.pdf",
+      "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/facturacion-be-cloud/v1.28.66/Facturacion_Be_Cloud_Presentacion_2_paginas.pdf",
+      "bytes": 2926667,
+      "sha256": "63e5185f807db6c178e5e6275afab5a0f6d82215b22afcf2c1eefaeb49fde1d3"
+    },
+    {
+      "name": "Restaurante Be · Presentación",
+      "filename": "Restaurante_Be_Presentacion_2_paginas.pdf",
+      "path": "documentos/restaurante-be/v7.2.20/Restaurante_Be_Presentacion_2_paginas.pdf",
+      "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/restaurante-be/v7.2.20/Restaurante_Be_Presentacion_2_paginas.pdf",
+      "bytes": 1505864,
+      "sha256": "be840a339e61a3bcb68c34e4e2f5c995374f4cd7a09151ae60f675f7eac7a3d2"
+    },
+    {
+      "name": "Restaurante Be · Manual v7.2.20",
+      "filename": "Restaurante_Be_Manual_de_Usuario.pdf",
+      "path": "documentos/restaurante-be/v7.2.20/Restaurante_Be_Manual_de_Usuario.pdf",
+      "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/restaurante-be/v7.2.20/Restaurante_Be_Manual_de_Usuario.pdf",
+      "bytes": 5117208,
+      "sha256": "105a165910c4ad35c9906299333c1494bfa3d6ac301cd050f997c00f5e68a00c"
+    },
+    {
+      "name": "Reloj Be · Manual v1.3.194",
+      "filename": "Reloj_Be_Manual_de_Usuario_v1.3.194.pdf",
+      "path": "documentos/reloj-checador-be/v1.3.194/Reloj_Be_Manual_de_Usuario_v1.3.194.pdf",
+      "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/reloj-checador-be/v1.3.194/Reloj_Be_Manual_de_Usuario_v1.3.194.pdf",
+      "bytes": 222720,
+      "sha256": "f3c082706ed5ed6777c982e1a369f85b8d3a3b9bc89636b2899a2b1a370c5fdf"
+    }
+  ]
+}
