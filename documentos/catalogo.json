@@ -57,6 +57,14 @@
       "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/reloj-checador-be/v1.3.194/Reloj_Be_Manual_de_Usuario_v1.3.194.pdf",
       "bytes": 222720,
       "sha256": "f3c082706ed5ed6777c982e1a369f85b8d3a3b9bc89636b2899a2b1a370c5fdf"
+    },
+    {
+      "name": "Reloj Be · Presentación",
+      "filename": "Reloj_Be_Folleto_Comercial_Redisenado.pdf",
+      "path": "documentos/reloj-checador-be/v1.3.194/Reloj_Be_Folleto_Comercial_Redisenado.pdf",
+      "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/reloj-checador-be/v1.3.194/Reloj_Be_Folleto_Comercial_Redisenado.pdf",
+      "bytes": 545813,
+      "sha256": "b5871c7ca2e8159424292403622b354e20e3f9ec474854bead5f9de2a66a9516"
     }
   ]
 }
