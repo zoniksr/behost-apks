@@ -1,0 +1,60 @@
+name: Contabilidad Be 169 R19 - migracion verificada
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contabilidad-be-169-publicar.yml'
+permissions:
+  contents: read
+concurrency:
+  group: contabilidad-be-169-publicacion
+  cancel-in-progress: false
+jobs:
+  publicar:
+    if: github.repository == 'zoniksr/behost-apks'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: zoniksr/behost-apks
+      TAG: contabilidad-be-v169
+      FILE: Contabilidad_Be_v169_R19_ARRENDAMIENTO_35_PREDIAL_CORREGIDO_WINDOWS.zip
+      EXPECTED_SHA: 05f1e4352ef78cc7e7b98b7d0721bb22c397b622cd218ef74f6972233b14f6ff
+      EXPECTED_SIZE: '8562694'
+    steps:
+      - name: Migrar el ZIP oficial Windows acreditado en BeHost 1197
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir original verificado
+          if gh api "repos/$GH_REPO/releases/tags/$TAG" > existente.json 2> existente.err; then
+            python3 - <<'PY'
+          import json, os
+          r=json.load(open('existente.json'))
+          assert r['draft'] is False and r['prerelease'] is False
+          a=[a for a in r['assets'] if a['name']==os.environ['FILE']]
+          assert len(a)==1 and a[0]['size']==int(os.environ['EXPECTED_SIZE']) and a[0]['digest']=='sha256:'+os.environ['EXPECTED_SHA'] and a[0]['state']=='uploaded'
+          print('La publicacion exacta ya existe; no se modifica.')
+          PY
+            exit 0
+          fi
+          grep -q 'HTTP 404' existente.err || { cat existente.err; exit 1; }
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 10 --max-time 90 --max-filesize 8562694 --output "original/$FILE" 'https://behostmexico.com/descargas/programas/contabilidad-be/'
+          test "$(stat -c %s "original/$FILE")" = "$EXPECTED_SIZE"
+          printf '%s  %s\n' "$EXPECTED_SHA" "$FILE" > original/SHA256SUMS.txt
+          (cd original && sha256sum --check SHA256SUMS.txt)
+          python3 - <<'PY'
+          import os, zipfile
+          with zipfile.ZipFile('original/'+os.environ['FILE']) as z:
+              assert set(z.namelist())=={'Contabilidad_Be_v169_R19.exe','Desinstalar_Contabilidad_Be_v169_R19.exe'}
+              assert z.testzip() is None
+          PY
+          gh release create "$TAG" "original/$FILE" original/SHA256SUMS.txt --repo "$GH_REPO" --target "${{ github.sha }}" --draft --latest=false --title 'Contabilidad Be 169 R19 | Windows' --notes 'ZIP oficial de distribución Windows acreditado en BeHost México v1197. Se conserva el archivo exacto, comprobado mediante tamaño y SHA-256. No se recompilan ni ejecutan los binarios.'
+          gh release download "$TAG" --repo "$GH_REPO" --dir verificado --pattern "$FILE"
+          cmp "original/$FILE" "verificado/$FILE"
+          gh release edit "$TAG" --repo "$GH_REPO" --draft=false --prerelease=false --latest=false
+          gh release view "$TAG" --repo "$GH_REPO" --json url,isDraft,isPrerelease,assets
