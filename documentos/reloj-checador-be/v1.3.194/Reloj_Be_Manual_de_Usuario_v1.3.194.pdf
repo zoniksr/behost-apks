@@ -1,5 +1,5 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.7
+%âãÏÓ
 1 0 obj
 <<
 /F1 2 0 R /F2+0 124 0 R /F3+0 128 0 R /F4+0 132 0 R
@@ -838,9 +838,15 @@ endobj
 endobj
 114 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://behostmexico.com/conexion/licencias/pagos/timbres/)
->> /Border [ 0 0 0 ] /Rect [ 263.1885 494.9 373.449 507.5 ] /Subtype /Link /Type /Annot
+  /Type /Annot
+  /Subtype /Link
+  /A <<
+    /Type /Action
+    /S /URI
+    /URI (https://behostmexico.com/demo/reloj/)
+  >>
+  /Border [ 0 0 0 ]
+  /Rect [ 263.1885 493.2935 335.523 507.6155 ]
 >>
 endobj
 115 0 obj
@@ -862,9 +868,15 @@ endobj
 endobj
 117 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://behostmexico.com/nosotros/)
->> /Border [ 0 0 0 ] /Rect [ 306.396 158.6 440.8905 171.2 ] /Subtype /Link /Type /Annot
+  /Type /Annot
+  /Subtype /Link
+  /A <<
+    /Type /Action
+    /S /URI
+    /URI (https://behostmexico.com/nosotros/)
+  >>
+  /Border [ 0 0 0 ]
+  /Rect [ 179.2515 156.9935 313.746 171.3155 ]
 >>
 endobj
 118 0 obj
@@ -876,9 +888,15 @@ endobj
 endobj
 119 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://behostmexico.com/conexion/licencias/pagos/timbres/)
->> /Border [ 0 0 0 ] /Rect [ 320.487 144.5 431.745 157.1 ] /Subtype /Link /Type /Annot
+  /Type /Annot
+  /Subtype /Link
+  /A <<
+    /Type /Action
+    /S /URI
+    /URI (https://behostmexico.com/demo/reloj/)
+  >>
+  /Border [ 0 0 0 ]
+  /Rect [ 251.8275 142.8935 334.9141 157.2155 ]
 >>
 endobj
 120 0 obj
@@ -1091,10 +1109,10 @@ endobj
   554 559.5 533.5 449 300.5 449 716 740 ]
 >>
 endobj
-133 0 obj
+133 1 obj
 <<
 /Outlines 135 0 R /PageMode /UseNone /Pages 170 0 R /Type /Catalog
->>
+ /AF [211 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 211 0 R] >> >> >>
 endobj
 134 0 obj
 <<
@@ -1426,11 +1444,178 @@ stream
 Gb!ku=``B.&Up?Zd>qI$Ta0Mhabs_Gm;1JGXs@q^.`qi]6=[#Ti0YK6pAXo9%>)WZ1mGAMFd4K=Z9[A^2#@"DOJ!p!$2ZM_':iCTo:H-l8Jfu(!\^4)[rcr$pp:UnV+KU'!+RG+5Z#-t(jdsRp,J=:CV"tLX_D7BIGmTqq%:SpjG=$3(XIT2lLhol.o0]<P^+1DEN%;9Xhlb-=&Ps,N,h/45/!s3^Y2mRraZpF*2H9ge%ubR`4%)q+l\;?.FMmt0L&rP$noI:eg/,ZP@.ll(HJ'6s0AH=^2:tF4*pkaEk)l;kg_,13.F`Ml0S'0qk*-6P_A4H+q9!oM]96P7Xs5;"H!&fb?k8Kr6Xus$U9q#H+mcB&7LekpG44MfY\cNT>/G(MgSftU=n+tVH]=bXJh(q#,\8Q*D^"ab)ta2OO4\N/9-#/B<N+X7/qt`TTN'tR_m^+P]T*7#SqjYZtBXtk(e'&a.CWDVj@2nrMF><oT!M\\]?8;LST.:[&Tp,;qn[Z0&6)UC@mRo;4h%*e\1bBhriu`rH%Eu*R'D>A+gtg>7#UKIYA<pSN)3hqOrs?gg^eCVg$jFR><bD@Bs@;b(Fnn3$Xbc1IrnoN;8;HKuo?DZCc[U@CZBgkN&OnP,J0t)gao-UpE2B/c"-RoUh[S$MkY?D\c!5J<qfs\2$-$oJqripWsPSa"1Uu93Nur2Rmc>i&SOM%MB+35D!t7$_+F*7]_h:p=k>L0&^H_oIuShnaM]2Wq_^-?#1uF\34`6dh)N<j5T.Q+n:1t+;n=TP+H4=?N@f<IKC$+?@ok`PX6b%!A@32`.%P*NR@KG'?792fC/HD!X8MGQlsCh+bVotZSD+XplfE#'MOETG>3Q0--ML!MQoYoAS)#h4"'1WI;9l+iTB'pFq3OdLNU^O-#O4K>ka5+P%6L124c4jUc7:cT!E:R@H['Ljb=Gl`Vkag00btt^H\VT+5X^+kPOk'*e_.Xn4=,N/e2j*ZnN_g8"eq6MjGF:Sqto^UClQbkH@o#\Gr:(=6`9&VQ*4Ui`=Y?j4Z43il\Pqf/if-)Yud'"^EJa7Co9aQ$MKYYrRTsZ,LX3/>IF)j1[\pgXF5:mK#`gG;tSk>AYCF\U,S120;tdVqk9=QIen'GF!^t"OGH/D&_2P@`b\).H:Ee@qp+b1Hqm2;$fNTK)Ee.g9bFdk3pjnjJKJ74?>'PQ"JFi&c>'bGBq0]ludA+dH]KrO(R%EI\,/XeTt0'q?eE$gLA-18`qQfL3.35;h_Je5r#R1`-Mh"CE#g<@EWG.IEUO+.5.,aAW!Nd2uDaGCH>!6T&u0VnWM9Qm[B(jE[[=)i2$7!_Y-lp'j/IC9EcM@=4BS8<u&oa0R7Yt2oBW7mLESV`=a+iWD1Y`4F2pP3["o8gF+S3_%$2ZSA5B!!`E";M<f(Z@cb2W[e6fi**M*.au&h]=rCSf6=":-''4p*7p/hZ1L%9<Anu=q/llh5X*p7I=tC,__Q-22Rb*H3:Xi#k6F<sf$#!q)S2j0j4X,HX.P#O^(bKU3::pC91'b.IK'umt&TL+Z,Xct@5(M5j&s@lUkQPrW&6X6qZF((P!\'pL+#_iZG-NEM_ip).S\74S$gc"`YmK;1TOeAj>mQq@@3Pg7#i=%1&&1d2%Q]=HU8](S.7WlD/QC7N<PqRZ@nkF?beB5+X!p`(I6U1q.FKB?-lF/AlmdnE=B.IYQ"B,+#<F?90S-_(VGUc^L>1(=k$R4\],YKH6#fH3%]E,D;P!_AU>bnbZKAt%Q#lZ,W\]P9!!&sG7'>3^Z;G-"d'UC>._nt?Hf:AJ.uU@of]CL4?NUdgC<biNZhJ/A[[A$V%F>>X?O2n)l65cjrC<=6GE3C9[m>j,I9Rfo1+3tY6h>J"(AQER+pXOQ6:TdCQj93]`A*\EfA+BiLX`b[/8BS,C'u(^gO76?_[u?9D3.W=j28KD>MN7-RoIu(3k&h?A(0+V^%ua8M>uIH&:WAI:sc)B1<iNF@h\R;fH?ZkYYY,e#!&O'$g4VM7D#\eiceB5,^-L^<(AVUZW/pZh_.S=YS!.$"jH3$W$t7</M]2Eq%$V*-m*.lh`X"gh\I5]H*C+mh5WNnBk^6JjZ[6?>`$<UMJMG5Q!g%E,5$_:WU_4'9E3ibIshP&jWJe5&]O963Fc]_EHNgu9j]W`i4WNZnHe!ZDRD&:kN)<5Wbig%'k2#Ik:D''',PJTLR1(k*aEK"V\+d=,J2M2&:.Otkf0A.L2*2rft8?)?<C7a3f:f]8\DJ^(Ph"R<*/"D/+P=7j1RDWU2u$U9G4;^lSN[dkY?'gH;e"Sl,8'sPcHAP`C7d3<$?>\ERs")7$GL=odBfjg45(L$>inAA>!2XC>JP3Ed`Qq4PjdLd#1a%oh_k:WrW6HT*->9*)sfREdb\*D`XFk"?#e&Nasg,YH56@\qXQT0[>CU1Tb:NPfs.0@rNOV\;n`S`uR(IBh0,oZ/4Zd#5q\9[b=PZomFupqnR&[Prj<9R4bNZ3meHp]Ni%4EU:kK:1#>Kco6K87p'hH0lV^D^1=h93+H?D<#]^kKcEq55t91BNa-qpi**Bs[0EH^koRH'<hNjC_O,2LBK"_e8_Q(ZR/uH(VtUS;=Z[?igfqnPg8Qiq/lb&]S%R&kK+QGi:M_Ssl,2)Zj#N*PZSf+r@%;=8;UI'M+0%MZl""pVAJ`s(*r["okp=<.<IJ):0ZZQ5O6Gp/f%]Y$5JX'hb;O1-A^s4tDH;fL.g-0LEF[)HboL0Z-ZY^)J3p4HLOSF]A#u*'*SpZ]a:XO.[P3E<;.J6P'tHU6T..3ccI)\LZ_K5^Etd%e%A`[0If<b2YfBJVgbqWqTlgD2ICQVgArf;]`+>cc\n'\8`S#;;Z;sQ+`L:k"0i77a#;,o[lpVK^~>endstream
 endobj
 191 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1911
->>
+<< /Length 3982 >>
 stream
-Gat=*gN)%,&:N_Cm%^%20EL[sl&-S:\VqOV[bU+@dg(\\'kSjl+Xnf,fCpgel=N[0FlE\R$CA)3cRr7]O+5T+Ai$0f&Y30!P);^>,QeY*k_^u^hKMbY8<Z<^!+VtU5Z0c<9"-Olni0WK>C(OJV.nr5>)F^N*Drm_+VUC7SQo4gm*BDtA/6UO8Y\*P9ff^0$tD:u2P$d[U-l!G]^e7u><@3^%4Mcb53'7&U^Agm16=8O819lqI_p=0?S4Kn%l9AW-kp(a1n)3;orClFo?CpoNo&WBnU5[Tk8/5iG=*a"HZ=3"J^,l=$8#d,r'I/s1jVTo2\#m6T/Z9D^o,'kT9_N=+UQs,$tL2$dE;MiP_pSS#(V"-i1$`_>#T%D+]C!eZ,EuRYK%kc%ZDToJ0,kCXDi5Q[r4DAd1:m<d0M&C.#cuXTY!'/n=u;)\KF>b:3=!UTc&.@J=kM=<R]ARoD:>i.`+U$[<$pHQ57`^e9Psr1QD?mk2uQX[W\=8rjn;C&,nb&*+3@-JUJ^,N]c:,(E24Y3eBca:rA,+Pjgb?gCdm<Rb'RpT!,YQG'Aa*b!/RY#QTD>6ptIhTgm<^TTBY;P0fjsQVh'rho"(j+]?#=V!rZtIMerQ+shZQs)4J>#p>4k,Z6?`)g7$goXPQk.6T*$VjW<5Hn)c//nd2!l9_0h,QhX\P^+,99>TYmCcT)!n<rfl(^k8ifr*B"prEFIM[BmkRXT3f&FOu>c<fn4*10U6a;$$J'^ORB\V`Ea(nQbU9fD7#eJ^t;6Wrq5i32&nn@M]<l9I??fMCbG(%A$RN%YIlYQ7\IB49kr0_BPtb;&&#HT+Q[0kl>Xe=&m&7V>*PS.4N,LAL.N(frWKgLP6?#%tj+mp-`&'N$WAG%YE'X#B=m]2NISVGmQSCAI#kp?q('hVDP2I_<5GR5)35#S0Opro*no.p#bNZF:r?]@,m:lbJC:]!El!BqLfR"F_k;Bkp(odSR@R0fQ>ep+^JZI8'GFeROosoL'47l:d??@qr9&EF5,o?("/6jWY`7\/e$kiJGFgkHtgRDW8fG+C("O;Vc[JrB@%UqP2LohJe7Y$i.+40=&@Q0N@iPL&MUHR4PO6gDj.%$_-Z&6Z$\[k*qc<bgjEX:VZ[&<B.(qQ2.2W)h'a>?Mm4_7F@L9a*,k3LX7$C6FuW!6+8Jr<)teoFc7^bH%ibpe(Q^I(ngQ&L0qI1erP*r^J=:$`27N<bUq1;?nBqibOOFtD:M\[eBDr;[VP1F%JXXtQPen.26G-I)/56mo;^$TKl'q/2Z&@P[@QFhW1B;f>BQDB$K<3f2W+,9HdMf%Jj0,\naD5I3M@m*J;L8ie+r+^Ge+l![(4@,!f<*\%-aLTZ7]D1fnN40kr:<?URe]t"Pp0oa89]%k%2LJ;NibZL"S6;-(-gkRQjgq1okT\_N#'?L(NnkWQo5'_JcOaE"B^^p/2p,#p,j/9&G`M46X3.W';jjA'$WM:9om/3*KO`"DVDMN"o)i8!=PWZ,1h\p<D^pqdW0b9NKn>c7U:])ce%<<T-]A)b9If#/O`?d%C]7d4J?U2Kkqe+\131B"b<P7.LbN/_XsZ+`$TW3V3e/NpTY$ER>H^?*Rq9bL2f$6![.3)V7@M'@%:Bke::T$M:Q9(NkGUUO7Xsq#aua86/+3%4b'El-YfuP5Wd$_Cg/hG3K>f!d/HX'qc]VnX9X:$L+4%P?bLkqlU0&DJhV/KRr'IK;Xhb&mi6+'h.nWcZ0]N@Cb'sa)^'<)uJ)hT,"n#/)BEq!cn)4#%cmM[lVof.UJ"BlQ+JYYK^q%`U3Kc:?&fsdYHZ0(TuB(nC&XK0/NI0o9J'&@$WfS"N[N?bY[("d6%jQ=jY]"1"\*Cf[ACD()_Y/)cO+D1O/1@X<WPI_!!Od2D6WDgEQR^OnUN)ER%8~>endstream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 .984314 .952941 rg
+n 0 0 612 792 re f*
+q
+98 0 0 31.64 36 736.18 cm
+/FormXob.1c622d96975a9bea5571b2e9d26d35e3 Do
+Q
+q
+1 0 0 1 295 749 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2 Tm 155.264 0 Td /F2+0 8 Tf 10 TL (GU\001A DE USO / RELOJ BE 1.3.194) Tj T* -155.264 0 Td ET
+Q
+Q
+q
+1 0 0 1 245 735 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 2 Tm 269.448 0 Td /F3+0 8 Tf 10 TL (Constancia anual) Tj T* -269.448 0 Td ET
+Q
+Q
+.929412 .854902 .721569 RG
+.6 w
+n 36 51 m 576 51 l S
+q
+1 0 0 1 36 31 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 1.7 Tm /F3+0 7.3 Tf 9 TL (BeHost M\001xico \002 Manual de usuario \002 Base: paquete 1.3.194 [S1]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 16 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL .031373 .454902 .482353 rg /F2+0 8 Tf 10 TL (< Men\006 principal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 510 20 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.6 Tm 38.658 0 Td /F2+0 8.4 Tf 11 TL (21 / 39) Tj T* -38.658 0 Td ET
+Q
+Q
+Q
+q
+1 0 0 1 36 625 cm
+q
+1.0625 0 0 1.0625 0 35 cm
+1 J
+1 j
+0 w
+1 .886275 .541176 rg
+1 .886275 .541176 RG
+n
+12 0 m
+36 0 l
+42.6336 0 48 5.3664 48 12 c
+48 36 l
+48 42.6336 42.6336 48 36 48 c
+12 48 l
+5.3664 48 0 42.6336 0 36 c
+0 12 l
+0 5.3664 5.3664 0 12 0 c
+h
+B*
+.12549 .141176 .219608 RG
+1 1 1 rg
+2.2 w
+n
+14 6 m
+36 6 l
+37.6584 6 39 7.3416 39 9 c
+39 39 l
+39 40.6584 37.6584 42 36 42 c
+14 42 l
+12.3416 42 11 40.6584 11 39 c
+11 9 l
+11 7.3416 12.3416 6 14 6 c
+h
+B*
+n 17 32 m 33 32 l S
+n 17 25 m 33 25 l S
+n 17 18 m 33 18 l S
+n 17 11 m 33 11 l S
+n 25 11 m 25 25 l S
+Q
+q
+1 0 0 1 66 80 cm
+q
+.031373 .454902 .482353 rg
+BT 1 0 0 1 0 2.5 Tm /F2+0 8.5 Tf 11 TL (18 / RECURSOS HUMANOS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 66 45 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 5 Tm /F4+0 23 Tf 28 TL (Constancia anual) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 14.5 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 3.1 Tm /F3+0 9.4 Tf 12.5 TL (Genera una constancia para revisar, imprimir y formalizar.) Tj T* ET
+Q
+Q
+.929412 .854902 .721569 RG
+.7 w
+n 0 7 m 540 7 l S
+Q
+q
+1 0 0 1 36 582.7 cm
+q
+BT 1 0 0 1 0 31.8 Tm 14.1 TL .12549 .141176 .219608 rg /F3+0 10.5 Tf 14.1 TL (Abre ) Tj /F2+0 10.5 Tf 14.1 TL (Constancia anual) Tj /F3+0 10.5 Tf 14.1 TL ( desde Vacaciones, selecciona trabajador y ) Tj /F2+0 10.5 Tf 14.1 TL (A\012o del aniversario) Tj /F3+0 10.5 Tf 14.1 TL ( y pulsa ) Tj /F2+0 10.5 Tf 14.1 TL (Generar) Tj T* (constancia) Tj /F3+0 10.5 Tf 14.1 TL (. Revisa nombre, folio, ingreso, a\010os de servicio, d\007as del periodo, l\007mite de otorgamiento, d\007as usados,) Tj T* (programados, disponibles y fechas registradas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 547.5 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.1 TL .12549 .141176 .219608 rg /F3+0 10.5 Tf 14.1 TL (Pulsa ) Tj /F2+0 10.5 Tf 14.1 TL (Imprimir / guardar PDF) Tj /F3+0 10.5 Tf 14.1 TL ( para utilizar el di\003logo de impresi\005n del navegador. Selecciona el destino PDF si) Tj T* (deseas un archivo y comprueba la vista previa antes de guardarlo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 498.2 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 31.8 Tm /F3+0 10.5 Tf 14.1 TL (La constancia tiene espacio para el representante de la empresa. No acredita por s\007 sola el pago de) Tj T* (prestaciones y no incorpora una firma electr\005nica autom\003tica. RH debe revisarla y realizar la formalizaci\005n) Tj T* (correspondiente. Un aniversario futuro se identifica como periodo futuro no devengado.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 485.2 cm
+Q
+q
+1 0 0 1 36 417 cm
+.8 w
+1 .886275 .541176 rg
+1 .886275 .541176 RG
+n
+12 4 m
+528 4 l
+534.6336 4 540 9.3664 540 16 c
+540 54.2 l
+540 60.8336 534.6336 66.2 528 66.2 c
+12 66.2 l
+5.3664 66.2 0 60.8336 0 54.2 c
+0 16 l
+0 9.3664 5.3664 4 12 4 c
+h
+B*
+q
+1 0 0 1 16 46.2 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 1.8 Tm /F2+0 8.2 Tf 10 TL (RECUERDA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 16 13 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 17.7 Tm -0.098853 Tw /F3+0 10.5 Tf 14.1 TL (Antes de guardar el PDF verifica nombre, periodo y d\007as. La vista previa de impresi\005n permite detectar saltos) Tj T* 0 Tw (o datos incompletos.) Tj T* ET
+Q
+Q
+Q
+ 
+
+endstream
 endobj
 192 0 obj
 <<
@@ -1454,11 +1639,313 @@ stream
 Gat%#gN)%,&:N_Cm%^&I#XRsKp;KdsA28.ppsSD#gBWO&*+jFm8C=tqIF!Kf,tk[O9cO2NAT;nfliABRa$49&o:"n(MOqME,QkXS6o#H"?+m#^/+9Md8RuP6A;E,NZ;=GCj#)!iN9*VH:hT"@'.hC+405666W,Wb.MadnIIGji[]BFC(II8(&/89;-'?Ig7Rp<"(P0\c+>-W('YS=rO7q'8?][^@KGiP>l3S=rkR/8#RD^?PRDjWtGQ;*r*l3W#A/'k#0RUG]i*,WN:T=$3B?uTE?iT0`nsEaTde2]^4emqaGNWo/jHQH:6>#10FS1?jT$VD"$m?f:n)=_+:IPbcOt$b^'$:4`AJD'4r;_Hu&6Y)i!7_k#$e)T8Xm%6P]?]J_ff#_"6/C5\5[aZG#tUitP)hL-E-t+kY<<KH2rkArM'UUc-+6b"jb>.M<:V_-Ue'.%&UYc:_p9n1'D&*g=*2GJra+_=TbGe@D?aBD@;+j0h3DmQ7/,h(/bR`3XNVB.qYO1i48HK%G(>kJ#kjk>gB\.Y]he^t_@`YrMA2SjLCSg\R:uXJVI`geH+DGTK4d^,'DR>;&d\OlQ&7Onmnf/T%4J#@&VM:$b2t6nY'2S.Je/0IH;aOn[hD\aUnslrq#A>)5lm,E$#5kY)>ROH_#)Imf[G(QPu"fC"+@2^&FLt$%o\@=MGYDX@8ZHd`D"8<ZtsXI'L$THLUQd)RseIE`CCEJ=B(u6CKtA)&Ua&RGOjggn,kJBN3#n\,%0hcd'%\9J`3S],KiG(A*/Nop7O2_)Z3UjLAn\t=rdgu"85[ID\YAP2rb:/3,Lo^Yq<>!$B7,W>)jXGmbDJH-DU]BVGc2i@G3H3d>jok`uq=(%./@7\hWHhYec?nFaH'('??>4"FdRI[M^'EV*;1Cg17=mo(h;Aiq!#1hHZZn^H]J\Y^183(`cR<mbeW]#?G<,H]KZ;cFH-rC'X#\KP7K+R4D8V#oru>Xd?WJ<4)iKAR;N]d67`$VDm>5-<!drPrE7V`VY3:nttbT]Nh4m%7=GgDk]^;+l9-VM,eOd/SfUPm<3)EiNlX^pIM&Q7^Y]&Cu-4l^@PG&0$A/2dI@;4]L=of?t[=;(l"_<4_st[(@.jPGHYG.-[3D^BE$[TF.]G0rs,3G"O'%CBC2_3D>+nZoO0EnJph6kQX.5Mh-M5k?4.Prs/^]6@_r[/ZaO)HSQcAk*=\"*VHnbH%?n0W"KAE7Ba(%c`3Xgn('Yl7hURN>f.N'4QOVKVRg5N?TliOp)lbAnmn`#:\ge*DTakt`rc*7#=3+[U.ttPs6r(TiAF$8P3UIjBZ,rD=.b]9K9s\l:4%$HXFg[6tc(N:7D^0"Cm"J4-;oG+?@9nC,\f^4C,J8BcjG[_qe.;KbV=_Ze*`d.&.9[l(%)hXTT97R0^9dm+lREu+Me1Spa%THBni6iQB?@tTM![112\u4hKDC86fJ<ouO`Q2pFEXn8]qC9B(,c]cAQ8fm[[&'^+;@dmV<\abfh\'!N.TD0gSWn#,A88&3&_qoLO68:D"3h84/4B'FUq1efA;A4?H.XIVtptEi:fpVLG9lQ\/7t*koZY*1b6*0F<h9-Uo[:GS"c]#.(o#-g[82_(CbUn;-im<96GScNq!eT@\Qu&Ir=+]7sTeuHbOF&",SGK:So(@_$TDN$E(e;]6K\dPt`cH.HH>0R!e$OJqkTZHJd/T6?7,mJ!a+l=#WeE$t+W8j:;0Kl.R6O7#jRj*r#1dL;snbDu<Ni:#dA4boD]l5q7$_V^H27pKWBl5fbTM'tRJD]brX#BLJ2:-[=F'6GY<5m`)t3PuS@(.ul@)[VWuJ:i1-"U=sPONR!u@VT/=tRb`7dL1KhbpYFP7IOWta%\V_'^@CG&D#QuDX6]E;jmdtsk9m/gm'L<p8)4[.YBNMl.TW7P_uV'W.n>)i'XJ;Ic2n9.l3BkrNUBsL#h$/c#1lJWX*^nUJ<k'<ff&@aHK>#0:SoNJ~>endstream
 endobj
 195 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2650
->>
+<< /Length 6928 >>
 stream
-Gb"/(>BAQ='n43,300*#6<GeA8Z+A1Xi/=`FX"trcI@8EJh%`X>UWk0pttg-MZjAa,SR#G5,=HTT&jGUm(%Q-S:q)kpa=9u<YA]odH.ihKMQgd,Q]ot]6A@Fk<(eWgb]>5#XCaA%0SP(V_T29/<<`%)GTrZYr#2!ZkRBlOGkTROXh(6G:pY4S+?%@dM5pGql;PGj%uRFXhlb-94+SI5?c0*96sMu5FGFTq><(F3(TIXUZ2\G`7PfU&91+@0@Ip7=<<8O-B4Zc8KnRK+(BJ:[t8AoT0,`)DB<Teik#^C4\r_b2qR\1nX_AtpA3VB+6`!YKI^>j#%,d6"5UYd5OU=Y7=NsW07\F*[.6d3@m;5?=oe^;7S.],5[T8Kn0S1tJUk4US%#Dkc]m[k_-kaU$8RBJ?E$N+4XO2h2e=Z<j<cRH#9*IN,Gj/`*&jUA_09im.&`pq2M6Ss1QCm#MWa4KgmBr;P_`VeC8==W/,cno41\j1s,q"P@GoUoWd7[l8lOX@WlaZ#Q"p!DZr)mtme#]JqStr#F4Br@q&uhq#%<RGJ?bp9Yndth>B9oRX<sXZOg+Tgh&%Y40R$i7q*l)HcOR5#pRW1hDu^$)M&V/j?>)+P+GDLI^uUh-e&ff)oi@"R,=K6T6/d,P2@mgd&>"K&_#FY[6O3\@8J:hR>T4.c6dhlrLmZ=N,^E?M35hT/$(ul,iuk&BPnB+/&Jepf.%V,Ha(5oAO78Pl5L@:#D>%Y`'d";]`1d=OY-Go=_r/ffkN_.XP=&rX0eunSGC>Kq#Iu?'<+,6,bgti(R<#Y=_MjRd*"`#`9ET3826IF:UB0[0bdRYB%%HbjNZ0ob.%(l"ZN@CEN6<s8_lXglM3t(L1ePlS_._uh3\q"%borLD3RHTPY]I\,@=ssM[<q)Q&k/%D6$j4^LJ]!#n/`c2S4BSt;Wm?V[u9tgHMc[`e_f4::*KmT#N;uh@h0&gY]%sIT:F/d@\+U4SF:H/HY0EM'&)HUeAB^;"Cf$hq/kmPKc15RE_asr&mIX@NP)^".B=uAX*^'qQ.a3Fb46`X/*.h.H7j?\-?UQJEoIRr*kIZd3X;T\0B/VV4;l0ZBYe+,E"aloH0=/solh*n3;)KrOqn$r5@>L^HH[[d+3t/RiIL"9NC=,GQn0to0FKW`V<Re40TSmofe&MrL!oBHprA300ZO>AL@*b)l]*&2lAWN%j<d(&B/d%&%*]b6U!(L0H%0bYn;UM;dBn!6fEI"=ec*R-Dbi@`Ji\5^18OD`e]/i^9OO>5Sf[0o!cZkW(^GChieJj+r73F.4';ss8*8aE4uqmV[Sh$'p*mlXpPNh1.KlXHi<J3JE'jIiE6jN-,V_[.kX[\K$U_g?h7-d[>_PsPDF(grg>+K-CZ>U?1+uJ?]U7D_`XOAR!KCU*`>4NNPq\a9WFWeq#%JfF)f4Y%V`?BR]GH8tN.lNoQX%4b'O9NkL<0.Q=D3%eCc-3j]$g@5!sfd?XpNMU/g+[MLLZC0S2?7XQk9;uTHQSN@tSa>3WA(M"HEHUTf0Ud:CQd`j^@VUcMCF?SKd]5)7O5S+B/l`,pD+*aR)jC_hAl^U1n[EMItU0,b35q2]:?/=3F's3SWQVE5@TjQh_;R/tbhN50rPSDHHZS'6M@Zp:jUEG?,"9ht.)0ml<!blXoL/cgc&?SK_$R32rrODOm\#q6<FNe!38g>W:l?mrd4334m8T]UPAd(Id.XUT-2-rh\(D>IWM:7Q"Z`?<=_768`Q/;V.kDH;K?i4f7>m%NDgY%t!cYa9Y,Y%A"<$60P2XMo$.@D>UVjdppp7d&4H`dcaF`&F.,i>*J+76^oOgF[95siRVBnC@iEFCUj,4)V:O+h5HLO?*IpPhD,bfT"_sB/1r9-c)Lot<i[2Wd9)qsIATM;fU/o%B3Nk$DCl4=<iW4R?S-cpn.gOPX(eP:<O&3N3kX25Un#[+Jf0fQaZpt??#Buth,:(h3#p,nUTJFGHp)NG`a#HAh\qp9?eHftJL<`=NA0%c6K:'-#jZ&gB8U,Y.CrU"/6)3*Ta0WT4?IT8g@mP3Oa*2,V*O<*mI0B#^lY?'UJRAa*`FrN&_RN"?o,6=-X>caePKAU0]Si*bggNNUc.hG<6"Gch7fHP?0S2_/`N9XDV,h\0m]bF1q2uAN:#hb_85^SJ7S#,;OO"(1#<7t/"f]X61=Df%i8aTo5o)lIaQ5Oe*XR]HZbu5lTd,#^h-HT>aLou1'6n[VCP'hoqWWj]?%gRrLRMI\V+o-\LDNior&;<dG-q^mJ#de#*6=S%jcrrr3RL!"'RL2T.N'2No+&C1LU81R<:[N#=GjNrMZ01Eh)Lo)0qG)%`9JTA89T0'k\3OCNe>=U55uJ]8DY&b.>d*ouF98it?<H_;AA<cm;]*hX8&r3F<_KhVVbOguOt+L=\O-ODS8'.:(9QBP1o?<HWi0m+ok\q!e4O<R@(lO6\MS=P-Y5g[Y6h4i>/a1_']7$E];I'c/S-r3E7CH[QG>Ri3W)7YiiiJpu'Lh^MLB&1NNbLAuGGo33oof]=kieaB)g0`a/%1HDfV%^'H0;fU2B*Wln%V;]M*^@)"qJmL*Z4rZg"ItNEl&4S7mMdg_tM0$D7ZD,Yac?d71=b:M^R@+F\"VM<./t77g*M(H4LG;-@^B"Z%J5-~>endstream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 .984314 .952941 rg
+n 0 0 612 792 re f*
+q
+98 0 0 31.64 36 736.18 cm
+/FormXob.1c622d96975a9bea5571b2e9d26d35e3 Do
+Q
+q
+1 0 0 1 295 749 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2 Tm 155.264 0 Td /F2+0 8 Tf 10 TL (GU\001A DE USO / RELOJ BE 1.3.194) Tj T* -155.264 0 Td ET
+Q
+Q
+q
+1 0 0 1 245 735 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 2 Tm 235.104 0 Td /F3+0 8 Tf 10 TL (Revisar y cerrar pren\005mina) Tj T* -235.104 0 Td ET
+Q
+Q
+.929412 .854902 .721569 RG
+.6 w
+n 36 51 m 576 51 l S
+q
+1 0 0 1 36 31 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 1.7 Tm /F3+0 7.3 Tf 9 TL (BeHost M\001xico \002 Manual de usuario \002 Base: paquete 1.3.194 [S1]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 16 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL .031373 .454902 .482353 rg /F2+0 8 Tf 10 TL (< Men\006 principal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 510 20 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.6 Tm 38.658 0 Td /F2+0 8.4 Tf 11 TL (25 / 39) Tj T* -38.658 0 Td ET
+Q
+Q
+Q
+q
+1 0 0 1 36 625 cm
+q
+1.0625 0 0 1.0625 0 35 cm
+1 J
+1 j
+0 w
+1 .886275 .541176 rg
+1 .886275 .541176 RG
+n
+12 0 m
+36 0 l
+42.6336 0 48 5.3664 48 12 c
+48 36 l
+48 42.6336 42.6336 48 36 48 c
+12 48 l
+5.3664 48 0 42.6336 0 36 c
+0 12 l
+0 5.3664 5.3664 0 12 0 c
+h
+B*
+.12549 .141176 .219608 RG
+1 1 1 rg
+2.2 w
+n
+14 6 m
+36 6 l
+37.6584 6 39 7.3416 39 9 c
+39 39 l
+39 40.6584 37.6584 42 36 42 c
+14 42 l
+12.3416 42 11 40.6584 11 39 c
+11 9 l
+11 7.3416 12.3416 6 14 6 c
+h
+B*
+n 17 32 m 33 32 l S
+n 17 25 m 33 25 l S
+n 17 18 m 33 18 l S
+n 17 11 m 33 11 l S
+n 25 11 m 25 25 l S
+Q
+q
+1 0 0 1 66 80 cm
+q
+.031373 .454902 .482353 rg
+BT 1 0 0 1 0 2.5 Tm /F2+0 8.5 Tf 11 TL (22 / RECURSOS HUMANOS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 66 45 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 5 Tm /F4+0 23 Tf 28 TL (Revisar y cerrar pren\001mina) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 14.5 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 3.1 Tm /F3+0 9.4 Tf 12.5 TL (Cierra una revisi\005n del periodo con informaci\005n conciliada.) Tj T* ET
+Q
+Q
+.929412 .854902 .721569 RG
+.7 w
+n 0 7 m 540 7 l S
+Q
+q
+1 0 0 1 36 542 cm
+q
+.666667 0 0 .666667 17 34 cm
+1 J
+1 j
+0 w
+.807843 .956863 .956863 rg
+.807843 .956863 .956863 RG
+n
+12 0 m
+36 0 l
+42.6336 0 48 5.3664 48 12 c
+48 36 l
+48 42.6336 42.6336 48 36 48 c
+12 48 l
+5.3664 48 0 42.6336 0 36 c
+0 12 l
+0 5.3664 5.3664 0 12 0 c
+h
+B*
+.12549 .141176 .219608 RG
+1 1 1 rg
+2.2 w
+n
+39 24 m
+39 32.28427 32.28427 39 24 39 c
+15.71573 39 9 32.28427 9 24 c
+9 15.71573 15.71573 9 24 9 c
+32.28427 9 39 15.71573 39 24 c
+B*
+n 24 24 m 24 34 l S
+n 24 24 m 33 18 l S
+n
+25.5 24 m
+25.5 24.82843 24.82843 25.5 24 25.5 c
+23.17157 25.5 22.5 24.82843 22.5 24 c
+22.5 23.17157 23.17157 22.5 24 22.5 c
+24.82843 22.5 25.5 23.17157 25.5 24 c
+B*
+Q
+q
+1 0 0 1 55 50 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F2+0 9.4 Tf 12 TL (Revisa jornadas) Tj T* ET
+Q
+Q
+q
+1 0 0 1 176.3333 42 cm
+q
+.031373 .454902 .482353 rg
+BT 1 0 0 1 0 2 Tm /F2+0 14 Tf 16 TL (>) Tj T* ET
+Q
+Q
+q
+.666667 0 0 .666667 190.3333 34 cm
+1 J
+1 j
+0 w
+1 .886275 .541176 rg
+1 .886275 .541176 RG
+n
+12 0 m
+36 0 l
+42.6336 0 48 5.3664 48 12 c
+48 36 l
+48 42.6336 42.6336 48 36 48 c
+12 48 l
+5.3664 48 0 42.6336 0 36 c
+0 12 l
+0 5.3664 5.3664 0 12 0 c
+h
+B*
+.12549 .141176 .219608 RG
+1 1 1 rg
+2.2 w
+n
+14 9 m
+34 9 l
+36.2112 9 38 10.7888 38 13 c
+38 33 l
+38 35.2112 36.2112 37 34 37 c
+14 37 l
+11.7888 37 10 35.2112 10 33 c
+10 13 l
+10 10.7888 11.7888 9 14 9 c
+h
+B*
+n 10 30 m 38 30 l S
+n 17 34 m 17 41 l S
+n 31 34 m 31 41 l S
+n 17 20 m 22 15 l S
+n 22 15 m 32 25 l S
+Q
+q
+1 0 0 1 228.3333 50 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F2+0 9.4 Tf 12 TL (Resuelve incidencias) Tj T* ET
+Q
+Q
+q
+1 0 0 1 349.6667 42 cm
+q
+.031373 .454902 .482353 rg
+BT 1 0 0 1 0 2 Tm /F2+0 14 Tf 16 TL (>) Tj T* ET
+Q
+Q
+q
+.666667 0 0 .666667 363.6667 34 cm
+1 J
+1 j
+0 w
+.976471 .862745 .92549 rg
+.976471 .862745 .92549 RG
+n
+12 0 m
+36 0 l
+42.6336 0 48 5.3664 48 12 c
+48 36 l
+48 42.6336 42.6336 48 36 48 c
+12 48 l
+5.3664 48 0 42.6336 0 36 c
+0 12 l
+0 5.3664 5.3664 0 12 0 c
+h
+B*
+.12549 .141176 .219608 RG
+1 1 1 rg
+2.2 w
+n
+14 6 m
+36 6 l
+37.6584 6 39 7.3416 39 9 c
+39 39 l
+39 40.6584 37.6584 42 36 42 c
+14 42 l
+12.3416 42 11 40.6584 11 39 c
+11 9 l
+11 7.3416 12.3416 6 14 6 c
+h
+B*
+n 17 32 m 33 32 l S
+n 17 25 m 33 25 l S
+n 17 18 m 33 18 l S
+n 17 11 m 33 11 l S
+n 25 11 m 25 25 l S
+Q
+q
+1 0 0 1 401.6667 50 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.6 Tm /F2+0 9.4 Tf 12 TL (Documenta el cierre) Tj T* ET
+Q
+Q
+Q
+q
+1 0 0 1 36 513.8 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.1 TL .12549 .141176 .219608 rg /F3+0 10.5 Tf 14.1 TL (Abre ) Tj /F2+0 10.5 Tf 14.1 TL (Pren\005mina) Tj /F3+0 10.5 Tf 14.1 TL (, elige ) Tj /F2+0 10.5 Tf 14.1 TL (Desde) Tj /F3+0 10.5 Tf 14.1 TL ( y ) Tj /F2+0 10.5 Tf 14.1 TL (Hasta) Tj /F3+0 10.5 Tf 14.1 TL ( y pulsa ) Tj /F2+0 10.5 Tf 14.1 TL (Ver periodo) Tj /F3+0 10.5 Tf 14.1 TL (. La vista toma un periodo quincenal por defecto y limita) Tj T* (los rangos extensos; para revisiones largas trabaja por periodos de pago.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 450.4 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 45.9 Tm /F3+0 10.5 Tf 14.1 TL (Revisa d\007as, horas, retardos, trabajo en descanso, vacaciones registradas o programadas, permisos, d\007as IMSS,) Tj T* (incidencias pendientes, cruces, horas extra y bono candidato. Las cantidades se basan en la informaci\005n registrada.) Tj T* (Las marcas incompletas necesitan investigaci\005n; una ausencia de checada no equivale autom\003ticamente a falta) Tj T* (injustificada.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 401.1 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 31.8 Tm /F3+0 10.5 Tf 14.1 TL (El bono candidato aparece cuando se cumplen las condiciones de asistencia programadas en el sistema, pero RH) Tj T* (debe verificar reglas internas y asistencia completa. Las horas extra se estiman con los l\007mites configurados y) Tj T* (requieren conciliar jornada pactada, descansos y tiempo real trabajado. El sistema prepara la pren\005mina.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 351.8 cm
+q
+BT 1 0 0 1 0 31.8 Tm 14.1 TL .12549 .141176 .219608 rg /F3+0 10.5 Tf 14.1 TL (Antes del cierre, resuelve incidencias pendientes, revisa los cruces y concilia correcciones y bajas. Para un periodo) Tj T* (ya terminado, captura ) Tj /F2+0 10.5 Tf 14.1 TL (Confirmaci\005n de revisi\005n \(motivo\)) Tj /F3+0 10.5 Tf 14.1 TL ( y pulsa ) Tj /F2+0 10.5 Tf 14.1 TL (Registrar cierre / nueva revisi\005n) Tj /F3+0 10.5 Tf 14.1 TL (. El sistema) Tj T* (impide cerrar con solicitudes pendientes dentro del periodo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 302.5 cm
+q
+BT 1 0 0 1 0 31.8 Tm 14.1 TL .12549 .141176 .219608 rg /F3+0 10.5 Tf 14.1 TL (El cierre conserva una referencia de los datos revisados; no bloquea correcciones posteriores ni ejecuta pagos. Si) Tj T* (despu\001s cambian los datos, aparecer\003 un aviso para revisar de nuevo. ) Tj /F2+0 10.5 Tf 14.1 TL (Descargar pren\005mina CSV) Tj /F3+0 10.5 Tf 14.1 TL ( respeta la casilla) Tj T* /F2+0 10.5 Tf 14.1 TL (Incluir en n\005mina) Tj /F3+0 10.5 Tf 14.1 TL (, a diferencia del alcance de la revisi\005n interna.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 196 0 obj
 <<
@@ -1489,11 +1976,192 @@ stream
 Gb!ktgQL;L&q/qEoV:#XBEI+7ZS-C+j-1S)1R]n6mH+GD0JdfJUs+a\ak,]4#ZB)aA<$<!<N25'"9^Q3#5[uV"p>,)-gWd!&tR>3jXWV`dd2]Vk_D!A9,BDQZR<i?dSPc3AL+TY:ikr&G$kaK,a6^p\p4e5/@E_ppi/hSVF8D;827mRnl=Ks5Lsm_jKXr-/C'DLB60iC-kUN7ZA"5R.Pcn,C[Zm]FjNor&LCl*F+!\/+X>Kb&IOZ=j@bWS6-B$hI51*pHWZGe,%!ZrJ7]1*9n!mTCA/M5cCV_`ra-4m'0<n$l`9dPOtJEE^Aj$b01bl\(KpMDRXLp`F8C?$,+Q`0D>cfbV]r%2&h9"Uq8t-'MC;6[`taggoqPnm:d%YEUri(_06Ko<h.Sirs7>TDP7PX.e^eE3Q(P=,,l&la.6s:lXImo%CX8(+2])u^M$,CZ8o1?"X,X6S;i0Nm,5d,'12*<TMY5;sqPWJr]'\]%TCVG>?5"fOhW_&l,qTPuD6KGG24s0br"C%JgmcTJ#,)!&M-n=%m[QA'(%Is`,IY'OkQea."m+Q[KW.q5_Bp>?_nYE+WLupYX/;id@\q8]CI]3dKB"'\"$eRX/WS729X:Q^$XpH))3Cf&ai^+D:5oL6&5.dAi<NVs*Fj6-V4aIMs-"6!!e)%5E+X9)fQ1=bhgJcq:ZVUW!A-Gc(f9INfT*910Vuil1#)jg#j!+"oTWU@@T.!QnBH5BPbki1*70"4Huc.nTb<'CEJ88LiHoe*l19>D&"UOJA>r2tP-OJ,^uAc1XI`&ZA@Y9CN8.7^)MlC#J\RAk0GpTTktp(Sn32R)<FR>n@/PNe`rW+gSdQi?Ku0rHMPJ1L]5:Lm&lK@6W>(]cR'mH9Zu%4h2DD.J6b.(JY"cDa%'XRsh:PH[`%e)5JG4B36Nfo3Wt2.g2GkDJJ,W"=Yr$TDrr-rAlX8[*3m)O!WZbE.Q="2!"Ff-/38gHQ,Y`oGf'J\_8%%N1p&D/;@\Lo.<9j@ln!MV9Sr0Q8FK+j5>S:%Y%m&t"I#tBpDS#+,bHcFo(:e>*g4,def2t/?/.S[k%M-*tBN^(6?qpM5=0F^mk>:XP/n%F&;rAsF'kqZ@D[udUP=,B\gpSBKUOd<Ug@\6nG-('NVo.F%60ZDGluh0%1Sg>18)SCc`b$YRJ_2rmN>%DX<VAss:]gq)#8Xap=*FibJHNHHIs.\j>n=$i<C_0Qb-9P8`GJ>Hg'6Z18I9((]O'.hKPjJ$GTaeblOHjmZG,,qa9-KR8bDa2\,<\s4uY(koCd^JSV]@f;0;>TDT].dgQGQH^(d\eBP!X@Y&sPmDG5N"-"e8,K9'n9*IS*G=d\mo!(,eF:P(id:hW-;6a4]k#e5q(^uZmSD#;5&@29'"^^7?o)@UKn-SS<?5NRX0SE;d4'X9=c^d@F@Kfgj1Lh&<.h6GaXX$QBb.RDu]M-A^L[m`/"Z`D+.NmSIKO2h8X:/JJ+!4W92Vm^Lm+$"sjT%?t[<aFOA]6`$F>lk+MJI#/tS!rNO1hHWB:-fXI:nhZa"Ie'sZA'Y9JOXTNqR6W&GQ9R]6KA*CP,j1\TVhKO2p;pe,H3pPd+mhLkiD$qc'uOoCt/C.jEaZ^0@4et!R3gR^.LU*?T5qULG8oL4lfF]p?FM9Rk?hLY]<fEotXU/;'<LR@i:"_E*WP*HJXuboDm1R1jL:jrpoS.3Z+K\84>.Om4mUijf32Zc1f_aBl'LujI#<FS4HbObmU"(jE75)&5uM@7@BS_4kH;C?j?.5JZaY.cQ+9817J=.OC@1I'$+G:Yjo1Wm%q6E>1eTop\\b]H07=<$:VY,WHHes-MYD;_>!;_*!;'!(K89:m0.!n&(sea^,g-J!pR`(D'2T)L'[F&i78WKIrC_C-K5mX"R5ga(4k%^9f\pfl+X3bN8"i"0+E/=*=`t!;iLC+)7AHqbC5;RSu?E6@+HI(LYke&lk,t$<JIR+3]+IL)3\Q_W,A!bQ?m+WTAJkLVn->Dn9o4@*0)acDJVgAcZR]WdQVAq"hl+aRkB4Q)rJjC>Zed1'#nG;%-BD6NmY:0(*nOS*jdG_q-n;7g_0j/OD-7c47K#]TJ5GEj7p8#_Fl-/X[@Q&;5&?AZ+%s$4i!`5Df-UtU<r)T&$Ep'T<drC.d"7aF4lG!m'3t_\]=\Q%s5/2-_K$Tq.*]*4s=)-gfqmHbP^X7=#_PO)mMIeA&sWW^rqYBl\isXPJ'K4cSrnTb(6AZFfuaOSrqfq)q,5*?#2pkq[oq9ZujP!UUfcm`NH[+A;_5TaH7uR]`HJ"$T&MXQh?\S=hqN);Su58"mMDNc!+K/hdm5erWKP7PgT~>endstream
 endobj
 200 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2251
->>
+<< /Length 6002 >>
 stream
-Gb!#\>BAOW(4Ol=302ptb7NSpfb_8$)L(2<[FL[g[lZY_$-Vg7TYcWQo[iPU5Y@@'LpeBdj6=KI6/Z"_F7;JII/GAIhgA";3hs/+":7Z+CD*<Wdd.WAB9Ot^6!fk3JI!u"1(+99MhuQ]@r+pr8[YG]2qXRqDE/87*)[>H'#^A4+b0(V6WGdhX6-"p@k!<ecB:_0F02/b&TaqX6H2G*l%%'ZaY-D)DkG5t9#?NuI$o4G7[SNH'I&CUP9Pq`PjO%t@cJ&J=H\Ia:VmO4Ad)G's7@a_^A7-Kd1="kiVVVfcDL7"eRs2$Qd\a&J#(OB#qtd9(B/qu[krG!hsC\97"3gs08+a>1tWV#+H[7]_-gY!U,\.ID4h;):M0.N^gPL(l2=3j7b^sBTh4.06JL:oNEJ?`#ID(%o-;@M&LJT0,%3`+QTn0VR/TM)OH`;_P+olh9"NaI"Wmj:1/ERiYV3]cM&3AuRBuomJ#o*)/i_)L-Ed[g8JfNmWaq1%VGjl?Q;:MUhpG&Ekqr;Y1-klM')u87q^Cqf<lD\VhakJ>U$&`u!K8,;&Z.=>!]]]Z5l?Nm["U4hX_NJZY>fdDGD%d#Ii0Sq!#QKI?6#e'T]B"''uF)cpjch8D6ggfIkY@c#dGAb-Tn$am_aA)"&mR-piegi!<H/@R`7*KC89Wp=Sd7SLp7U9af"5G@$$Y;&2"*'*i9Ws6&_8J%%Heo7XQY1>]8AUmM#T^/.Z5NGrY0>K2hcj@3RUp(kt2ki0FuEaj&o=c(U6:Ai)2^rCM=`iE\d0"Q"ci@o6-cE8iR+/5^#0!4F"B,^:rs1314aV;[B^Bh@5r"Ar(j,-G%\RmXjLb2Kbqm)1WTCQofli]^&1^7KXa6sJ$"0q`N,G&dN1q:4j&jQuIarD&\$%tYML_rsN+*E7ej/R9[GoJs&;O_14=O;G>n<;]*.abH7'd=;8T=16NLSK_?WRRC/FKsBhf?ZH&"RDsYSAZfjpAsQQ<`nDusnB0KAG-"Uh%QS38ga>H1pCk_U1mQ_g\Gb@R93hc04dWU0Tc[MSrfH2Ls3\q.\#H^B#Jm/Ehfm7D3OhMSRTK1/W=B2]#gesgNt?r7D6<e8F&SMo'k9Rk3SM&Y<DbIt%'["8q%.)$W`Nl\9d<;j?7P$XUM3:m?7NOl>,UDZelW9]VS'3O?'W!pC8G^rR_,SF:JKF`j#-N599&BLj=A<kUsO1"#M85F!]jn$9s0e'j$#"d"^tAtAlU]82jMq<7^#,eF#A`eI;%uE3=(/S^ELj#4.;23P(WXh<7b1Ddn.[3WpT)c:4W;CW/bTBPu$K?`5SHW+*do]Kl4,?0eRLirk&;=26crGo:O&kDt7j(itO7eYV9B"%#K81Xffj)OP*:?Wp3V@'_FOa<M*KV:+S&>NrkX>!\P@;%H<3R%ZAAL#8aT&/>5"=7>\`rPV[!Wg/JiO]W,`Vpt.o91md$iK)a$=g_>g<b:\Cn`I\o6iLm(ULOf!C!kDiLM1.C\+77<G^Ob=If-).6\TYo@%)teeLa6tdTO^\,DTm&JK]l"Q[HCBDh":k$hQ")/.RqX,LT!/f&hka,_Ou?JK-)H>3r#o8q--,PC%"(FqS#C(,7`Ki&IR>6pINR+6Js%f/QsD<FPZ'6&W1>9c\5g$\l#b4FhY$M]X`AM:`GiiXdXI1WlP()g$8jbQN-th;]g[E5uTtFAeq7`fB:')raOQpWE\f$\OCibO-Q?ODQMVo[8hp,-;Y'*Wj2b?2#JC8ofPdof8YqWRgp\Gm<WZ\4IfZ/`C4`&)KG>ZEH#pge+nd`ea0oKO!c]?^%T0g3Y46@/sueUW0>f_$2?oFb!?'b0I_.*Mr>!aO,qApQT`.8XRa0W^\nQBRG-/r7otG2<T0<>6_.N;H49d83(.*g=g6qDJ(l@kG@3/@#Ys?MW#S&%q<Z"<^OjFC.++oW^?9!#=12j.,+C&#=LcnlD@EkV[K;JF,J)^Jl'%hV2"_k-kAO=@KADNdn+9)SlVMB><c>Z,NdG,Le!d`BWnHJ<?<2/b5YatX#"sho?+97g_#IXh\&e2TqBWS'r&^iA>Xt4k-Y86'TA.$F9[/N_J!Z%Y8G+Ag\*SRs1Au.,%_&A?Sa!!gIoT73Ubb^^Ipe4l\CAct;g!XbmJ]RoaC*B],quVrG>[JGlrj\Yp]9!)X58nPrFG&8/j<@u]!lZfPkn-@g$f(E9cKs'&'n(*'<f_'@+O:b<N<ef=L7[&fXX7c4+=.U"[=^;)KYR4TPkoh2#0?_[+`b~>endstream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 .984314 .952941 rg
+n 0 0 612 792 re f*
+q
+98 0 0 31.64 36 736.18 cm
+/FormXob.1c622d96975a9bea5571b2e9d26d35e3 Do
+Q
+q
+1 0 0 1 295 749 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2 Tm 155.264 0 Td /F2+0 8 Tf 10 TL (GU\001A DE USO / RELOJ BE 1.3.194) Tj T* -155.264 0 Td ET
+Q
+Q
+q
+1 0 0 1 245 735 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 2 Tm 244.296 0 Td /F3+0 8 Tf 10 TL (Expediente de evidencia) Tj T* -244.296 0 Td ET
+Q
+Q
+.929412 .854902 .721569 RG
+.6 w
+n 36 51 m 576 51 l S
+q
+1 0 0 1 36 31 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 1.7 Tm /F3+0 7.3 Tf 9 TL (BeHost M\001xico \002 Manual de usuario \002 Base: paquete 1.3.194 [S1]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 16 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL .031373 .454902 .482353 rg /F2+0 8 Tf 10 TL (< Men\006 principal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 510 20 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.6 Tm 38.658 0 Td /F2+0 8.4 Tf 11 TL (30 / 39) Tj T* -38.658 0 Td ET
+Q
+Q
+Q
+q
+1 0 0 1 36 625 cm
+q
+1.0625 0 0 1.0625 0 35 cm
+1 J
+1 j
+0 w
+1 .886275 .541176 rg
+1 .886275 .541176 RG
+n
+12 0 m
+36 0 l
+42.6336 0 48 5.3664 48 12 c
+48 36 l
+48 42.6336 42.6336 48 36 48 c
+12 48 l
+5.3664 48 0 42.6336 0 36 c
+0 12 l
+0 5.3664 5.3664 0 12 0 c
+h
+B*
+.12549 .141176 .219608 RG
+1 1 1 rg
+2.2 w
+n 24 42 m 39 35 l 37 20 l 34 12 29 8 24 5 c 19 8 14 12 11 20 c 9 35 l h
+B*
+n 17 25 m 22 20 l S
+n 22 20 m 32 31 l S
+Q
+q
+1 0 0 1 66 80 cm
+q
+.031373 .454902 .482353 rg
+BT 1 0 0 1 0 2.5 Tm /F2+0 8.5 Tf 11 TL (26 / ADMINISTRADOR Y RH) Tj T* ET
+Q
+Q
+q
+1 0 0 1 66 45 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 5 Tm /F4+0 23 Tf 28 TL (Expediente de evidencia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 14.5 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 3.1 Tm /F3+0 9.4 Tf 12.5 TL (Conserva el paquete original y revisa el alcance del requerimiento.) Tj T* ET
+Q
+Q
+.929412 .854902 .721569 RG
+.7 w
+n 0 7 m 540 7 l S
+Q
+q
+1 0 0 1 36 582.7 cm
+q
+BT 1 0 0 1 0 31.8 Tm 14.1 TL .12549 .141176 .219608 rg /F3+0 10.5 Tf 14.1 TL (Abre ) Tj /F2+0 10.5 Tf 14.1 TL (Cumplimiento laboral) Tj /F3+0 10.5 Tf 14.1 TL ( y revisa ) Tj /F2+0 10.5 Tf 14.1 TL (Hora y trazabilidad) Tj /F3+0 10.5 Tf 14.1 TL (, el estado de integridad y la revisi\005n semanal. El m\005dulo) Tj T* (re\004ne controles operativos; sus par\003metros y avisos deben revisarse cuando cambien reglas o disposiciones) Tj T* (aplicables.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 533.4 cm
+q
+BT 1 0 0 1 0 31.8 Tm 14.1 TL .12549 .141176 .219608 rg /F3+0 10.5 Tf 14.1 TL (En ) Tj /F2+0 10.5 Tf 14.1 TL (Expediente para autoridad) Tj /F3+0 10.5 Tf 14.1 TL (, captura el periodo, pulsa ) Tj /F2+0 10.5 Tf 14.1 TL (Aplicar periodo) Tj /F3+0 10.5 Tf 14.1 TL ( y descarga ) Tj /F2+0 10.5 Tf 14.1 TL (Expediente completo ZIP) Tj /F3+0 10.5 Tf 14.1 TL (.) Tj T* (Tambi\001n puedes obtenerlo en Reportes y exportaciones. Antes de entregar informaci\005n, verifica que el periodo y) Tj T* (las personas correspondan al requerimiento recibido.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 512.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3.6 Tm /F3+0 10.5 Tf 14.1 TL (El paquete contiene:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 490.8 cm
+q
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL .12549 .141176 .219608 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14.5 TL .031373 .454902 .482353 rg /F3+0 10.5 Tf 14.5 TL (expediente.pdf) Tj .12549 .141176 .219608 rg (: resumen legible.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 470.3 cm
+q
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL .12549 .141176 .219608 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14.5 TL .031373 .454902 .482353 rg /F3+0 10.5 Tf 14.5 TL (expediente.json) Tj .12549 .141176 .219608 rg (: contexto, res\004menes, correcciones y datos estructurados.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 449.8 cm
+q
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL .12549 .141176 .219608 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14.5 TL .031373 .454902 .482353 rg /F3+0 10.5 Tf 14.5 TL (marcaciones.csv) Tj .12549 .141176 .219608 rg (: evidencia tabular.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 429.3 cm
+q
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL .12549 .141176 .219608 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14.5 TL .031373 .454902 .482353 rg /F3+0 10.5 Tf 14.5 TL (marcaciones_originales.jsonl) Tj .12549 .141176 .219608 rg (: registros originales para revisi\005n t\001cnica.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 408.8 cm
+q
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL .12549 .141176 .219608 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14.5 TL .031373 .454902 .482353 rg /F3+0 10.5 Tf 14.5 TL (jornadas.csv) Tj .12549 .141176 .219608 rg (: detalle diario.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 388.3 cm
+q
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL .12549 .141176 .219608 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14.5 TL .031373 .454902 .482353 rg /F3+0 10.5 Tf 14.5 TL (revisiones_semanales.csv) Tj .12549 .141176 .219608 rg (: revisiones registradas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 367.8 cm
+q
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL .12549 .141176 .219608 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14.5 TL .031373 .454902 .482353 rg /F3+0 10.5 Tf 14.5 TL (MANIFEST-SHA256.txt) Tj .12549 .141176 .219608 rg (: huellas digitales de los archivos del paquete.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 319.5 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 31.8 Tm /F3+0 10.5 Tf 14.1 TL (Conserva el ZIP original. Si modificas un archivo, su huella ya no coincide con el manifiesto. El PDF resume la) Tj T* (evidencia; consulta los archivos de detalle cuando necesites todas las marcaciones. La presencia de hashes sirve) Tj T* (para verificar integridad, no constituye una certificaci\005n de la autoridad.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 270.2 cm
+q
+BT 1 0 0 1 0 31.8 Tm 14.1 TL .12549 .141176 .219608 rg /F3+0 10.5 Tf 14.1 TL (La casilla ) Tj /F2+0 10.5 Tf 14.1 TL (Incluir en n\005mina) Tj /F3+0 10.5 Tf 14.1 TL ( no filtra este expediente. Desde ) Tj /F2+0 10.5 Tf 14.1 TL (Empleados) Tj /F3+0 10.5 Tf 14.1 TL (, ) Tj /F2+0 10.5 Tf 14.1 TL (Resguardar evidencia) Tj /F3+0 10.5 Tf 14.1 TL ( permite) Tj T* (documentar un resguardo; ) Tj /F2+0 10.5 Tf 14.1 TL (Liberar evidencia) Tj /F3+0 10.5 Tf 14.1 TL ( registra su levantamiento. Estos controles no sustituyen los plazos ni) Tj T* (la revisi\005n jur\007dica de conservaci\005n.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 201 0 obj
 <<
@@ -1545,248 +2213,638 @@ stream
 Gb!kt>BAOe'Roe[300cC>HO^O"aEV;9?X],VCoapn?A3:Nf'WT<g&sClhSgu0hH%o1;in+P=`.UrQb5aD'LLFO7[p[L?NGF:S(.@+Y>?<`Zh;A93NlZ=#3Dlcf.L8po6$/-+W]Moc"Pq:\0[<To2ECRV.(/Os5`38goZ3+Z#WQHh,Clk#]/-Z:Mj:b`b.h3aWc,<%:tCaic@e,@r'FC1hJ_XWtP6=-U]bT5c_%1/qop),$AE,XRnH6,n-L?g]1k$k5e)6jOV1/PCm8IN;8IAIDVGP98Z[*X)%uShB6_gXl(Nc5/-@s%$c1Os1MoO2%FNHWiV-a*/#F7c)q>(B\$?-@Cr7dSQ'^-@i@#8X=`B?jPk)1:[E&h#mGXl?_8`Bh1=`gT/0;7k-"KSCp3?F2S2UjNLIl,(llsI+&WLE]X5/-5-.Tk!4lge<!:NUSbN0jM>@P+!us].EaN)OG\jJaLr!pk.0l*HGunuXpRg8K_.mGK<A@_Tc:A>VVs>eR;Zc6+_bk4=J4R.b!0e)rKm'U(=IQ6T.g8K7hMs>&\q3-LpJd5&VTq4;1(m;9FEN\D-YU,eOJ/_]j"o@(d-"p5lcF(R7L;#a"Z3&J3nPr;$qB'nf>o_f2"*g.3T/]K7Llb?[T9RFNN%iI+n;6Rp5tMduI*r)Zt[aq]uT4`4MqgJeW3VUBI[ZT.`]m=Xa*C`d]e<_D"o]DJFh:MiPQk9Sk`'-2?H(>>'6cJP4I]q;"BPf2(6CLX!:DL=9H3W;iZabT"Gp4b6[1kg^nrC#P?^6H[9b!`Uup_WW^0&8DQ`,QE\5=rT6K]'+9H5RGsH";drFo^Q>0#ns_oCFeh8F.]$`4q;nU_pJ"g7:`>I9j:oeU9^ock"J?FFVZRI%DBT&WCrg2/-9uL/jfVGl1_dD8!lCOIu4_'fX][9SYf'Gi'6A8GBsbNkmH6u0LD*t.@If5D)$X!'(kj_$#An9C+=HOHD&hIS(aOKLI.7JM9j.rU$rjd]Sif:4q\XBX6P#4NBg&uF;8i)C;H4.Y4^A)J[3WcAtn"^IB_e^Y*uB@qq*urKVf7@J85k*:3/QQ<j9f&A%15J=4jr;D@;3XB\F2feJ8V[W\sRO%6O!t\t8kB++)%kmukSmpS.28kE<>0cB;nh*6a:GD*Y&,E3j.VEKrjpj!IC]9_JW2I>FY/\^Tc%fiP5Q@nD+5Tk]j)UZ$GG:HI6FUq![gSC>iF'ae3L\%VMi\01Cm_,j@+fgRXQ=7&3"iaYQ'fjRE5D*\G5%K's13(3`&):G"c.bM)K'A=Y(%6UFlD8/LjmFHMSQTi?^K81uS-.eaE`hK!^B>ctPPO*dE6n[=8=&c,CBn[,e6iC+!p\=EdiCf6R3/C#o0H:GR#F*8[#\4u2=!'W(g39It#?X"/3S3!4`#Hn1BnD(927.Z:E1D!B_!)H.#AgF>d\R`OU;YD\On]$&7AM.:p+6/i9Q6H3iC;[SOYKNU<>KT;KSraKM`615o6HomB!*%ZGdtiRcFM8_6f%VSQgdk&d5BN<[a6mNEW#4N._Y.#Xp\/9H4'Yb+a)9C`[>257?*!uh8+5Cg+?o7m1muNfN-N5-)]m>_te@'.h2jN_9gM?Z7<TToTj5-/M#o.b'&K0O7h0rj8Y=94*s3\UO2ufB9su1%<t"O=r_GDG!YF`V4;KUE(o;n-XDf$Y]4i_SO`\4,*->c",u(&ec~>endstream
 endobj
 208 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2872
->>
+<< /Length 7673 >>
 stream
-Gatm=gN)(-&q-CUkXVgXL'dA;Ct5[>bEcCVI*naq[E1U?306O^6]QFhU3up2#"XbDdP.9HE?#Q75kO=/K>,-a4T$SocYQ&BH;6-N8s5(oQQuYFd/4!:c=c$HP!k`A^'sK><>nE.Y@aX00Z*B?<E'pKI#b%;@UK"16im)q`I9(CK)K=8hcBF8hpk'7/5g5N7VNk-FCB8.`c@bH\l@)*%ujA'WnA1=e_sG@89'a^*oCQrWXrY`""E8dKT^'1-&`)ujerc5=HO"ZT`E!*q%B^,^O)2Ih)s9Tft3l*ofRLnDbfPpMbiu.^7KfKoU]B]OqbWlC%+'MhpD9]^"D$E(AY7q0*"1#m.'o"O&\`fmf<VJN0<C=JBABj&k2sgrrKonC0fAl3MNRKC36"JF@V[g.9k8[d'gCHTo#"^U^.W"lJWU2J4Sqj]:"K=GBaUX#pl]%N:!:2MgP;.d[0iF,=TiQ3#,o]ZP'7fiO(\HR[-.CWW1&GMD.m!;4!h+BPFD\3ieZsrE;/B's7/<cEq3Q!r[-_s#]HAaS5`c,7!oK!a%MkO1"HX^,JQD-pR?t`"SsA#CSET^dPQ4o.nM@]%AGn`&GinO-aecJGG%X_ISRlI,'6==qlDe3r8+)jnn@j(_;Q:WLeW<GW`DJ_pFNEdX1nA1\3j4Oi2X?ELqUX"0+'AOR_b-!di'-=QRqFjtktR=TESl3t;l1Kcf94@"^u%$r>(]r#D#^:HO9&)=N>n1#%*Bd:QJXa8d$7$9\/BrPQ@(nRpI[f?\Z/+.*YeaMo_V'Q\a>^^C0b^sc@/nKXQqESr/GhH,Fu7Xe`p9/\:5?BEF)jY/n/lkF5XD_XGi^QJJ<2r8D_a9:#cn\%"g9G8-q9+YBojiK`r\@EbN"OR<+GI%5l1[g/lpm2F/("bMGo]FWAcD(Aj6+GN<kbSHaP`6J/q;.e=8@lk+C<lm=fWkfdBn,u\&HLgtbZJDX8`+Y`I7.5G>1]W>^hPlmeZ6?a)Bd5'ZH<RjRML]b#\XCDChsaq^eVl0fZ%G):6*Br5<0iN38e5V?NposhNZU*1:F32cCopAMSW4t?6Uue/;ID;a^I/DoA(RNJHRD5mfN`89fBGG?;I^h3-q-^b<46afYS)6]j`D5Y,IBEf$o[HG!tIsQ`oq^e@4R40<=r*/kpMkXjK..0:=*Tai]j-^4B5Rf$s0lSc5lH=MhP-I7L/;j$!</GCuL5R[i#QeSW%CYt[Z5X_S$bRZ]&$o;8YTS2WP/eWZTebZ2N3HJNaP8X#KW9b=0VG.mugX;^mLGZ*\R<keYNY[A]-r"[#,de!%\1i7]<CV(8(d-=%#nMTP^1C^cX8u)YQ`]+CR[46=pOCHsNg73ud9HC`E4]m33$O?)^o[Y@_9:+"T\POnAmr5I'm;l41nLnlgi1cjIFk[n>f<;.Qnju\e84a)B"bA&!,R?H1lIo4d]>6@!<W?iCY(;(6(q[SgT&07P2._7q?B+CL>h,0$8#A63&H*tF0qFZ5+F/VQVWO9S?./UFK=:BSB_.OTp[K3X&*e2o1KHn6F<WmV5$"8qRT/r8#IW9GDY#2noq\(0e48_k%.p(!D1#DV*$W6j+)3!toIi2RP^&T%?cAL7i.:AXm;FRT.Rl:fKU[+u+,^+%]!q#lR#SQ<2H>Yul%A"bS_#)pfQ*"'ege;bgXFHMg+DsMM%/B#I5OH9K<5ZnD$.i=5e$Q(JHJUoDr7'\H8:@J:]>hUrnWYq@B6KM5rFFoFhZ@hQ#slGd:#R./d&ZC6h]:tqo2FN>ig%4HD(Bp[!uSfAXA(_fs!m<910[%0rjQae)eR-,F(IhA:%B2&<E1U`NCudOFcagBLe[_.t^)THge#&Xcn"Y#[Z>.gK<:<m?>-d$+/@:[)!FDn>u4%ZY]7%\N8q\lgNJW'-="q3PMuU8N.>X>urFS?b4NCJ_3"u-R318**VVrIT>Ns-jC693OLfE(gOnc'*U5epFC+Zqh:m5jh#4"ok[gd"%k=O=**JBej7-PGm06RTkH&B)O(c2:i<;Ee4Ui?'agbLm?WKb>-,fGA_$.m4Ko+nomR)/"P1$nrtdLOUptKK'RLVF[X;o%*k\bmJe^X*&G0I$9o$lmmI!f"Fd*Uh4uoe:'gW,r:1WN%^a"s]$M7ue1r#Hj8Lkf\i.jU"=+]-5Zibg)lSRb(X-$&@ep,BN=]_P$o%Rn%f;&%Pb:Je0[t31knmk"RFh4\*l^2'kl=tOPBIssF,2*D,GOaQX.FJakKQN/B!CefHN/%H,P3`/=#=:;,'THjJKnG6DY/JA#eD+Di'rPrrJ8ceqbr6AoK>immf24ipZlor/o)]/6Cdm#V2)fr\k.qc`:il)5_q<<MU4BH2<bIk*,(iEu>:Zqcig(-M>fJUk1n(?9XLk>>Bl1l20Q"6c8j2)"iR_lhcq0ueFYUXCc>>l`LUGiT[ggdV_Q1hfW*H<RZr>P5d3]ha_!&D1CZ27X?CU3KIn6i#m\?cVNe`PRU0H<0B]FGhYEPAsgGe!W`df]DloA>@SHJj80pImQ$FquW&F=Uqqikoc<ehCaT;pBn3$HqL9Q5Y73)4HP)n-gRp`<t.B;7aQ*t2e)ati0HpT*R+J=c#fRU4F]g$oFb7[*O+W7]B0KsO$9]$@H=s.S]*Xim!tN_R-d_eO`iaDX)sld`k@CW\p>-)V':?bR-iMqg'bij*8.-LbQUpMs;"o*_V_Npk<njK&P,2)ac3[:qXo0?oJ6@q4e.[/.k9\&^Y.I`ae@?SK4W1=`e)mR#H`q/-7"p\1r?lmFN.[i7\YftY#V@E,^:DT7[V);@1F1Nkn+f_2PAZ/]94G(jhN%YseeoBS&\GrWIGrLS@SLEkY`ULVZOkl+l=^%D/jjN!g?girU%Ai0B,pgFlS~>endstream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 .984314 .952941 rg
+n 0 0 612 792 re f*
+q
+98 0 0 31.64 36 736.18 cm
+/FormXob.1c622d96975a9bea5571b2e9d26d35e3 Do
+Q
+q
+1 0 0 1 295 749 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2 Tm 155.264 0 Td /F2+0 8 Tf 10 TL (GU\001A DE USO / RELOJ BE 1.3.194) Tj T* -155.264 0 Td ET
+Q
+Q
+q
+1 0 0 1 245 735 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 2 Tm 234.856 0 Td /F3+0 8 Tf 10 TL (Soporte, glosario y fuentes) Tj T* -234.856 0 Td ET
+Q
+Q
+.929412 .854902 .721569 RG
+.6 w
+n 36 51 m 576 51 l S
+q
+1 0 0 1 36 31 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 1.7 Tm /F3+0 7.3 Tf 9 TL (BeHost M\001xico \002 Manual de usuario \002 Base: paquete 1.3.194 [S1]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 16 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL .031373 .454902 .482353 rg /F2+0 8 Tf 10 TL (< Men\006 principal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 510 20 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.6 Tm 38.658 0 Td /F2+0 8.4 Tf 11 TL (38 / 39) Tj T* -38.658 0 Td ET
+Q
+Q
+Q
+q
+1 0 0 1 36 625 cm
+q
+1.0625 0 0 1.0625 0 35 cm
+1 J
+1 j
+0 w
+.878431 .933333 .811765 rg
+.878431 .933333 .811765 RG
+n
+12 0 m
+36 0 l
+42.6336 0 48 5.3664 48 12 c
+48 36 l
+48 42.6336 42.6336 48 36 48 c
+12 48 l
+5.3664 48 0 42.6336 0 36 c
+0 12 l
+0 5.3664 5.3664 0 12 0 c
+h
+B*
+.12549 .141176 .219608 RG
+1 1 1 rg
+2.2 w
+n
+40 24 m
+40 32.83656 32.83656 40 24 40 c
+15.16344 40 8 32.83656 8 24 c
+8 15.16344 15.16344 8 24 8 c
+32.83656 8 40 15.16344 40 24 c
+B*
+.12549 .141176 .219608 rg
+BT 1 0 0 1 18.033 15 Tm /F2+0 26 Tf 31.2 TL (?) Tj T* ET
+Q
+q
+1 0 0 1 66 80 cm
+q
+.031373 .454902 .482353 rg
+BT 1 0 0 1 0 2.5 Tm /F2+0 8.5 Tf 11 TL (32 / TODOS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 66 45 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 5 Tm /F4+0 23 Tf 28 TL (Soporte, glosario y fuentes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 14.5 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 3.1 Tm /F3+0 9.4 Tf 12.5 TL (Encuentra ayuda, comprende t\001rminos y conoce la base del manual.) Tj T* ET
+Q
+Q
+.929412 .854902 .721569 RG
+.7 w
+n 0 7 m 540 7 l S
+Q
+q
+1 0 0 1 36 599 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 4 Tm /F2+0 13 Tf 17 TL (Pide ayuda con informaci\005n \006til) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 549.7 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 31.8 Tm /F3+0 10.5 Tf 14.1 TL (Indica empresa, m\005dulo, versi\005n, equipo, navegador, fecha del incidente y mensaje literal. Explica qu\001 esperabas y) Tj T* (si el movimiento aparece en el historial. A\010ade una captura sin contrase\010as, c\005digos ni tokens. Esto permite) Tj T* (investigar sin restablecer accesos que s\007 funcionan.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 514.5 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.1 TL .12549 .141176 .219608 rg /F2+0 10.5 Tf 14.1 TL (BeHost M\011xico [S2]) Tj /F3+0 10.5 Tf 14.1 TL ( \002 Tel\001fono y WhatsApp: ) Tj /F2+0 10.5 Tf 14.1 TL (55 8501 4401) Tj /F3+0 10.5 Tf 14.1 TL (. Correo: ) Tj /F2+0 10.5 Tf 14.1 TL (asesor@behostmexico.com) Tj /F3+0 10.5 Tf 14.1 TL (. Atenci\005n:) Tj T* (Porfirio D\007az 67 Int. 1, Barrio San Juan, Tultitl\003n, Estado de M\001xico, C.P. 54900. Coordina tu visita.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 493.4 cm
+q
+.031373 .454902 .482353 RG
+n 0 2.2875 m 130.515 2.2875 l S
+n 138.327 2.2875 m 219.3765 2.2875 l S
+n 227.1885 2.2875 m 299.5230 2.2875 l S
+BT 1 0 0 1 0 3.6 Tm 14.1 TL .031373 .454902 .482353 rg /F3+0 10.5 Tf 14.1 TL (Abrir WhatsApp de BeHost) Tj .12549 .141176 .219608 rg ( \002 ) Tj .031373 .454902 .482353 rg (Conocer Reloj Be) Tj .12549 .141176 .219608 rg ( \002 ) Tj .031373 .454902 .482353 rg (Probar el demo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 467.4 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 4 Tm /F2+0 13 Tf 17 TL (Glosario de consulta r\010pida) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 183.1 cm
+q
+.807843 .956863 .956863 rg
+n 0 277.3 540 -24.2 re f*
+1 1 1 rg
+n 0 253.1 540 -24.1 re f*
+.964706 .964706 .929412 rg
+n 0 229 540 -24.1 re f*
+1 1 1 rg
+n 0 204.9 540 -24.1 re f*
+.964706 .964706 .929412 rg
+n 0 180.8 540 -36.2 re f*
+1 1 1 rg
+n 0 144.6 540 -24.1 re f*
+.964706 .964706 .929412 rg
+n 0 120.5 540 -24.1 re f*
+1 1 1 rg
+n 0 96.4 540 -24.1 re f*
+.964706 .964706 .929412 rg
+n 0 72.3 540 -24.1 re f*
+1 1 1 rg
+n 0 48.2 540 -24.1 re f*
+.964706 .964706 .929412 rg
+n 0 24.1 540 -24.1 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 9 259.1 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.9 Tm /F2+0 9.3 Tf 12.2 TL (T\011rmino) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 259.1 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.9 Tm /F2+0 9.3 Tf 12.2 TL (Significado en este manual) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 235 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (RH) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 235 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Recursos Humanos: revisa personas, jornadas, solicitudes y periodos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 210.9 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Folio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 210.9 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Identificador del trabajador en Reloj Be. No sustituye su clave de n\005mina.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 186.8 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Passkey) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 186.8 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Llave de acceso que usa la seguridad del dispositivo personal.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 162.7 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Clave de cuatro n\004meros) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 150.6 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 15.1 Tm /F3+0 9.1 Tf 12.1 TL (Identifica al trabajador en los canales que la admiten; no confirma por s\007 sola una) Tj T* (asistencia.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 126.5 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Incidencia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 126.5 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Situaci\005n que requiere registro y revisi\005n, como vacaciones, permiso o incapacidad.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 102.4 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Pren\005mina) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 102.4 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Informaci\005n previa para revisar la n\005mina. No representa un pago.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 78.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Layout o mapeo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 78.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Relaci\005n entre columnas, claves y conceptos que espera el sistema de destino.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 54.2 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Geocerca) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 54.2 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Zona configurada para la pol\007tica de ubicaci\005n del registro.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 30.1 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Hash / SHA-256) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 30.1 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Huella de un archivo o dato que ayuda a comprobar que no cambi\005.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 6 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (QR temporal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 6 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (C\005digo que abre o autoriza un paso concreto y deja de servir al vencer.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.929412 .854902 .721569 RG
+.7 w
+n 0 253.1 m 540 253.1 l S
+.4 w
+n 0 229 m 540 229 l S
+n 0 204.9 m 540 204.9 l S
+n 0 180.8 m 540 180.8 l S
+n 0 144.6 m 540 144.6 l S
+n 0 120.5 m 540 120.5 l S
+n 0 96.4 m 540 96.4 l S
+n 0 72.3 m 540 72.3 l S
+n 0 48.2 m 540 48.2 l S
+n 0 24.1 m 540 24.1 l S
+n 0 0 m 540 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 36 173.1 cm
+Q
+ 
+
+endstream
 endobj
 209 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2896
->>
+<< /Length 7585 >>
 stream
-Gatm=>BAQ-&q9SYfLNEkJdLq<S/:)2[$*=*pWT$cklX=?2I2JB5glq7ld%1K;NrBIf$r`b#m)6RqsAgV_8@@4s(3"]q)+\ViP5V%07X9YJEqDuFa`oLL]^;6^uk_^6]hQmbfs"%5E'Q.S-gqW(-gj11pPLnB2JYX"L0%'T&BE7Vf/rAri>4@B9<aN)PqF%e%(WM)"Y:7BeH.8&![ZlqWO-Ve^5bm&E4h/1VOka/j^O6*cN/j^][FX0-PY'Hp2S(4B0,6O9m2MKBjL['E@VGZ+PA#g$p_FI.]UN#+&E\a-R<U$D4NYIJ=8sYCJF$nML"IY4(<FB:,eAKSY"ZV_:=3r33*FkC+sK@"(mZ^r%RW[M((eJ0eV\&En$DpdHjDC"3OFPe*!Sd-q=!:=ZI]7afkJkXf85a[cCa"K@1&=<J2)I/`5`7IV<DLOogm<"R&m:r8P*5IfqK_mnYV-@QpB1%U6YeFIR]hWgtlpB:.VO_MU^JG6A;A-oeuY3@KMG5>H%l4kl3[na>GO95@K$ib;+pBU2M=<9J3[jZdGOa4m!O2Ud3"GuV8+.:cU'`Wp^W^^GA=IPu0MPVkJhAtT7_E1FE;#j.ST<K_;eeF=l%B89O$9pt%o[?[[e,;EI)^*'?5DYE:ac!=a<a7bq2kQA'X><;>;,&Q,j[E2m*au`X"Aq].E6/"A+Hi#4E0#^df5UdqlE%$_dl!"K/Z"T?##u9u8/RJbWk#B6$;[>mF\U&3k'U4+^4Z#SKc"'p-8WVG5q*b[+V_#\=&sFEkD_7k1<2g`6dmn89m0arl\<5;S6X4JPpLjjlr9!LmSR\p!OPWNMbN)TncXgg&M%FR(ML<[VK"9WR%ir9f#Wioe\`$GO>X>D1Y(^O2:NN_A1<_c[PR\%0eHUH#9D*V"aL-W:F'A3TH,)L&g9pBLub*R*#_>c=e-L;jNo<Bb6DZN9[HAIU?q='NdJ.)D?\$)aKF'jpj8Ms;*j&s=ZYftq"MCh1Utg)U+hiP0d>g]>EF)L7,fi\"CAYN-ff;.#U,NCY"C*BL:>#$GJt$%+8&IcOPZWp27b?\V(PK?k)tat424F`?<^_?'c;f&rPPhKrSk``f,r=&(%*JJKsJciXq]:3Zph+erW[MMEioluROQ]$$^<K*:i7b@ZJs3BXIhJG:#jJe7?Lucq4Udmc_q4:r(qa?_V3.<B8Fs*(aZ[BI.LQigTN&g3)ih"30-!N3;(]:L&28`&rN(H/T.*!0!Ymh\<F^ZS5$,^huOpDpk9Bu*0DP"ZlZ(kVl+5%OVGjP[_j0U[/4=,Ifsq^GGQAUhiKP3'CmjH3(fJ6N&);`nT]f68OM\DZA:t'>1,n`%u:m>Xpo[tU_,9UGkksT=G9Nb40^,=N;4E(D]$/hcT[7#8W$q*$p732!]K+[QjLWsk_U_+!&\TOr>(\g6&_LXolQ&2n54]q]8nWRgjZCBib=ldSiE',$$rUG@b/id!N&9jTBdd*%_Lqa`;mgIO0q&.^[\CuS71*PgU#$K-98Q!A-sOCGj/X>7_5nPe>6Y[0RNTb[9ECV+7t:8_+W[0f"9=06A6JtOR8^_2*36Q^4Z2G^Z;T8=%ZM.WGpGbOb1a_..ig_mR9X;;38?Qb`i%JK(>)CaLj!;[_,n[#!8?7A5+F!o]]fYZCo$O]1:A(O2/LATbjQ<a8,mJ1?-j)r;A<hc43K83B;Wg8Bnkao9V3gR:1Ek6aSa/.uUs-0'Z\)oN3u1C7A/G$.rPTH??ad7%0Z3]o\YN^<[0mW>8FFVpOSJJSFQoX=77QjQI]EY<k19hMX4O"*Rd@r#DLe(Gu>oW[U#MODLCjgV(&?^.`TP1D.u?-ps%A0*ULm:1:^tk'd+IhM^7WO>1FnauEdp[uWpDfh\c8F`ZLZf$-X*BVDg=,g%H1dnVTPc2+FC'Te[,D+V(g4'U>k'oH=&"0pd`#<um>B?b:uBI=!ZPdX-IA.!NT806qQ/0;JRVIR!p.?)_UhXljP5&1L!.-Xd>C?d=&8BZI!N0=@=mrM<j,9:PC#4"9@$Alj*7il/>jqM8DQ>"aT-:Zc\cS4c@Ge*$`orqI*4TaaY:AB0U%E*g;nX9C)d5"#lD@1775"7-kOe%_PlcA'T`19r.s"Y6/<^]^fT*&Tj'>EDCeL5*'1.PHoEFZ;?mghc=kl<J=bA,TDQ.gn.7FuX)+E0\<\#'AaE;U/pn+LotA(rRUb+HggnSV#P;g`tb'KZ2u*RjSZ^?J_cGZ\rSN*C;^EQ-K]rJDVV/%._-=6t06Z#tn-Yeso+<ZH#6%Yo>5TChKoQ@>P>]bfI?[\eg<$\f:C7iD7URVlmu/t[7T^)hcLHSuOGo_#+`/*@QpiFap/nNmKrcfY\$qLXX9PYi4m=F)Ea#)d$No6_TiJI8XH%=-k8@6,4pm`^sk$3mYVFGj!:C+P?,k,6^LAptAJ#U1>8Oqc+4@;;#h'5e&9@i"PZ*+mt1OT]oL]\;MG+cCu\?!A8Fs.C#Lre+95T%eEN2(]Wu<22CKVFAmU[Ne](,,nHE?#.!c(NP)S[4>JWC0-=Z_.DN>*6!aH)*MVj1uoKIZD+`+i+Qr=GL[IEnVj0\8lZhA#<]G?"nnHL^&@!%\j]pU7=6lOitV(lh&>+>\kdMOGg,)1e@3#q(ZqaGY%qfE)V+ANWss3CB%a</Yf\c.\U"GhIFlWMPFg+.NCP;Y76sh@I/DuYqog;X?ad_!dE+H$eB9`W\MQYY'?PBF@WVma"cAbu/9OmmRd)`?hYA2`.Vd)^8K]1/eS8!bXR@H&\a$)1[O*Hm<RfHPHg9ji"-Q"rdq[g#1jF*!Kf-$$Dq%+A?7fr>)9/Vp[^@E]Yf`3rMGLgnGc"Wb^MRm2\(H:.O[`O3B2c00g;s/n/*Ls(-g>>]e-ulhqk&mB2Es$@iTU;\Dm$J~>endstream
-endobj
-xref
-0 210
-0000000000 65535 f 
-0000000061 00000 n 
-0000000134 00000 n 
-0000000241 00000 n 
-0000029371 00000 n 
-0000030898 00000 n 
-0000031025 00000 n 
-0000031153 00000 n 
-0000031280 00000 n 
-0000031408 00000 n 
-0000031535 00000 n 
-0000031664 00000 n 
-0000031792 00000 n 
-0000031921 00000 n 
-0000032049 00000 n 
-0000032178 00000 n 
-0000032306 00000 n 
-0000032435 00000 n 
-0000032563 00000 n 
-0000032692 00000 n 
-0000032820 00000 n 
-0000032949 00000 n 
-0000033076 00000 n 
-0000033466 00000 n 
-0000033594 00000 n 
-0000033723 00000 n 
-0000033851 00000 n 
-0000033980 00000 n 
-0000034108 00000 n 
-0000034237 00000 n 
-0000034365 00000 n 
-0000034494 00000 n 
-0000034622 00000 n 
-0000034751 00000 n 
-0000034879 00000 n 
-0000035009 00000 n 
-0000035138 00000 n 
-0000035268 00000 n 
-0000035397 00000 n 
-0000035527 00000 n 
-0000035654 00000 n 
-0000036049 00000 n 
-0000036175 00000 n 
-0000036455 00000 n 
-0000036581 00000 n 
-0000036861 00000 n 
-0000036987 00000 n 
-0000037267 00000 n 
-0000037393 00000 n 
-0000037673 00000 n 
-0000037799 00000 n 
-0000038079 00000 n 
-0000038205 00000 n 
-0000038485 00000 n 
-0000038611 00000 n 
-0000038891 00000 n 
-0000039017 00000 n 
-0000039297 00000 n 
-0000039423 00000 n 
-0000039703 00000 n 
-0000039829 00000 n 
-0000040109 00000 n 
-0000040235 00000 n 
-0000040515 00000 n 
-0000040641 00000 n 
-0000040921 00000 n 
-0000041047 00000 n 
-0000041327 00000 n 
-0000041453 00000 n 
-0000041733 00000 n 
-0000041859 00000 n 
-0000042139 00000 n 
-0000042265 00000 n 
-0000042545 00000 n 
-0000042671 00000 n 
-0000042951 00000 n 
-0000043077 00000 n 
-0000043357 00000 n 
-0000043483 00000 n 
-0000043763 00000 n 
-0000043889 00000 n 
-0000044169 00000 n 
-0000044295 00000 n 
-0000044575 00000 n 
-0000044701 00000 n 
-0000044981 00000 n 
-0000045107 00000 n 
-0000045387 00000 n 
-0000045513 00000 n 
-0000045793 00000 n 
-0000045919 00000 n 
-0000046199 00000 n 
-0000046325 00000 n 
-0000046605 00000 n 
-0000046731 00000 n 
-0000047011 00000 n 
-0000047137 00000 n 
-0000047417 00000 n 
-0000047543 00000 n 
-0000047823 00000 n 
-0000047949 00000 n 
-0000048230 00000 n 
-0000048357 00000 n 
-0000048639 00000 n 
-0000048766 00000 n 
-0000049048 00000 n 
-0000049175 00000 n 
-0000049457 00000 n 
-0000049584 00000 n 
-0000049866 00000 n 
-0000049993 00000 n 
-0000050275 00000 n 
-0000050402 00000 n 
-0000050569 00000 n 
-0000050759 00000 n 
-0000050964 00000 n 
-0000051270 00000 n 
-0000051397 00000 n 
-0000051578 00000 n 
-0000051763 00000 n 
-0000051967 00000 n 
-0000052273 00000 n 
-0000053053 00000 n 
-0000061737 00000 n 
-0000061968 00000 n 
-0000062656 00000 n 
-0000063440 00000 n 
-0000072291 00000 n 
-0000072519 00000 n 
-0000073212 00000 n 
-0000073975 00000 n 
-0000081290 00000 n 
-0000081524 00000 n 
-0000082368 00000 n 
-0000082458 00000 n 
-0000082758 00000 n 
-0000082836 00000 n 
-0000082938 00000 n 
-0000083061 00000 n 
-0000083181 00000 n 
-0000083310 00000 n 
-0000083434 00000 n 
-0000083558 00000 n 
-0000083694 00000 n 
-0000083817 00000 n 
-0000083954 00000 n 
-0000084086 00000 n 
-0000084210 00000 n 
-0000084337 00000 n 
-0000084467 00000 n 
-0000084597 00000 n 
-0000084725 00000 n 
-0000084852 00000 n 
-0000084972 00000 n 
-0000085097 00000 n 
-0000085222 00000 n 
-0000085341 00000 n 
-0000085468 00000 n 
-0000085596 00000 n 
-0000085720 00000 n 
-0000085852 00000 n 
-0000085982 00000 n 
-0000086111 00000 n 
-0000086236 00000 n 
-0000086362 00000 n 
-0000086489 00000 n 
-0000086622 00000 n 
-0000086753 00000 n 
-0000086878 00000 n 
-0000087009 00000 n 
-0000087126 00000 n 
-0000087472 00000 n 
-0000092601 00000 n 
-0000096701 00000 n 
-0000100275 00000 n 
-0000102888 00000 n 
-0000105908 00000 n 
-0000108446 00000 n 
-0000111745 00000 n 
-0000114009 00000 n 
-0000116633 00000 n 
-0000119270 00000 n 
-0000122054 00000 n 
-0000124742 00000 n 
-0000126699 00000 n 
-0000129879 00000 n 
-0000132441 00000 n 
-0000136115 00000 n 
-0000139215 00000 n 
-0000141852 00000 n 
-0000144032 00000 n 
-0000147007 00000 n 
-0000149011 00000 n 
-0000151576 00000 n 
-0000153776 00000 n 
-0000155851 00000 n 
-0000158594 00000 n 
-0000161634 00000 n 
-0000164562 00000 n 
-0000167266 00000 n 
-0000169689 00000 n 
-0000172033 00000 n 
-0000174102 00000 n 
-0000176181 00000 n 
-0000178279 00000 n 
-0000181162 00000 n 
-0000183347 00000 n 
-0000185551 00000 n 
-0000187343 00000 n 
-0000190308 00000 n 
-trailer
-<<
-/ID 
-[<f4192b2265b1612fbe4facbad73fdf06><f4192b2265b1612fbe4facbad73fdf06>]
-% ReportLab generated PDF document -- digest (opensource)
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 .984314 .952941 rg
+n 0 0 612 792 re f*
+q
+98 0 0 31.64 36 736.18 cm
+/FormXob.1c622d96975a9bea5571b2e9d26d35e3 Do
+Q
+q
+1 0 0 1 295 749 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2 Tm 155.264 0 Td /F2+0 8 Tf 10 TL (GU\001A DE USO / RELOJ BE 1.3.194) Tj T* -155.264 0 Td ET
+Q
+Q
+q
+1 0 0 1 245 735 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 2 Tm 234.856 0 Td /F3+0 8 Tf 10 TL (Soporte, glosario y fuentes) Tj T* -234.856 0 Td ET
+Q
+Q
+.929412 .854902 .721569 RG
+.6 w
+n 36 51 m 576 51 l S
+q
+1 0 0 1 36 31 cm
+q
+.313725 .341176 .415686 rg
+BT 1 0 0 1 0 1.7 Tm /F3+0 7.3 Tf 9 TL (BeHost M\001xico \002 Manual de usuario \002 Base: paquete 1.3.194 [S1]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 16 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL .031373 .454902 .482353 rg /F2+0 8 Tf 10 TL (< Men\006 principal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 510 20 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.6 Tm 38.658 0 Td /F2+0 8.4 Tf 11 TL (39 / 39) Tj T* -38.658 0 Td ET
+Q
+Q
+Q
+q
+1 0 0 1 36 701 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 4 Tm /F2+0 13 Tf 17 TL (Alcance de esta edici\005n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 651.7 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 31.8 Tm /F3+0 10.5 Tf 14.1 TL (Documento preparado el 11 de diciembre de 2026 con el paquete Reloj Be 1.3.194. Describe las funciones) Tj T* (observadas en sus archivos. Las pantallas pueden variar por licencia, instalaci\005n o versi\005n. Las ilustraciones) Tj T* (explican procesos; no son capturas de datos de un cliente.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 588.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 45.9 Tm /F3+0 10.5 Tf 14.1 TL (Los pasos de Android se basan en los flujos de vinculaci\005n y autorizaci\005n que documenta el panel web. Confirma) Tj T* (las etiquetas con la versi\005n de la app instalada. El lector f\007sico exige desarrollo y prueba de firmware; los archivos) Tj T* (NOI y CONTPAQi exigen validaci\005n en destino. Este manual no certifica una instalaci\005n en producci\005n, una) Tj T* (importaci\005n externa ni cumplimiento jur\007dico autom\003tico.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 562.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 4 Tm /F2+0 13 Tf 17 TL (Fuentes de la documentaci\005n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 527.1 cm
+q
+BT 1 0 0 1 0 17.7 Tm 14.1 TL .12549 .141176 .219608 rg /F2+0 10.5 Tf 14.1 TL ([S1] Paquete Reloj Be 1.3.194, proporcionado en este proyecto.) Tj /F3+0 10.5 Tf 14.1 TL ( Revisi\005n de m\005dulos de la instalaci\005n privada y) Tj T* (sus flujos; no se modific\005 el software para elaborar estos PDF.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 230.5 cm
+q
+.807843 .956863 .956863 rg
+n 0 289.6 540 -24.2 re f*
+1 1 1 rg
+n 0 265.4 540 -24.1 re f*
+.964706 .964706 .929412 rg
+n 0 241.3 540 -36.2 re f*
+1 1 1 rg
+n 0 205.1 540 -36.2 re f*
+.964706 .964706 .929412 rg
+n 0 168.9 540 -24.1 re f*
+1 1 1 rg
+n 0 144.8 540 -36.2 re f*
+.964706 .964706 .929412 rg
+n 0 108.6 540 -36.2 re f*
+1 1 1 rg
+n 0 72.4 540 -36.2 re f*
+.964706 .964706 .929412 rg
+n 0 36.2 540 -36.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 9 271.4 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.9 Tm /F2+0 9.3 Tf 12.2 TL (Tema) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 271.4 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 2.9 Tm /F2+0 9.3 Tf 12.2 TL (Archivos principales revisados) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 247.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Panel, empleados y configuraci\005n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 247.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (admin.php; admin-empleados.php; admin-configuracion.php; api.php.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 223.2 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Clave, web y Android) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 211.1 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 15.1 Tm /F3+0 9.1 Tf 12.1 TL (admin-worker-access.php; worker-access-lib.php; index.php; assets/app.js;) Tj T* (admin-app.php; admin-face.php; admin-biometria.php.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 187 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (C\003mara y kiosco) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 174.9 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 15.1 Tm /F3+0 9.1 Tf 12.1 TL (admin-express-enroll.php; express-enroll.php; admin-express.php; express.php;) Tj T* (express-lib.php.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 150.8 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Huella f\007sica) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 150.8 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (admin-reader.php; physical-reader-lib.php; physical-reader-api.php.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 126.7 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Horarios, vacaciones e incidencias) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 114.6 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 15.1 Tm /F3+0 9.1 Tf 12.1 TL (admin-turnos.php; rh-shifts-lib.php; vacations-lib.php; rh-incidencias-lib.php;) Tj T* (admin-constancia.php.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 90.5 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Asistencia y n\005mina) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 78.4 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 15.1 Tm /F3+0 9.1 Tf 12.1 TL (admin-asistencias.php; admin-pasar-lista.php; admin-correcciones.php;) Tj T* (admin-prenomina.php; lib.php.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 54.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Exportaci\005n y evidencia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 42.2 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 15.1 Tm /F3+0 9.1 Tf 12.1 TL (admin-exportaciones.php; export-report-lib.php; admin-cumplimiento.php;) Tj T* (lib-compliance-2027.php.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 9 18.1 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 3 Tm /F3+0 9.1 Tf 12.1 TL (Hora, privacidad y respaldo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 184 6 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 15.1 Tm /F3+0 9.1 Tf 12.1 TL (cenam-time-lib.php; admin-privacidad.php; admin-respaldos.php;) Tj T* (worker-access-lib.php.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.929412 .854902 .721569 RG
+.7 w
+n 0 265.4 m 540 265.4 l S
+.4 w
+n 0 241.3 m 540 241.3 l S
+n 0 205.1 m 540 205.1 l S
+n 0 168.9 m 540 168.9 l S
+n 0 144.8 m 540 144.8 l S
+n 0 108.6 m 540 108.6 l S
+n 0 72.4 m 540 72.4 l S
+n 0 36.2 m 540 36.2 l S
+n 0 0 m 540 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 36 220.5 cm
+Q
+q
+1 0 0 1 36 192.3 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 17.7 Tm /F3+0 10.5 Tf 14.1 TL (Identidad del paquete \(SHA-256\):) Tj T* (a6e23ca6a7f22e7bbfe93212baa6c53706ea94f8f31db4c4e47845140459b27d) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 143 cm
+q
+.031373 .454902 .482353 RG
+n 143.2515 16.3875 m 277.7460 16.3875 l S
+n 0 2.2875 m 177.4185 2.2875 l S
+n 215.8275 2.2875 m 298.9141 2.2875 l S
+BT 1 0 0 1 0 31.8 Tm 14.1 TL .12549 .141176 .219608 rg /F2+0 10.5 Tf 14.1 TL ([S2] BeHost M\011xico, informaci\005n institucional y comercial.) Tj /F3+0 10.5 Tf 14.1 TL ( Consulta: 11 de diciembre de 2026. Datos de) Tj T* (contacto, domicilio y atenci\005n: ) Tj .031373 .454902 .482353 rg (behostmexico.com/nosotros/) Tj .12549 .141176 .219608 rg (. Ventajas y demostraci\005n:) Tj T* .031373 .454902 .482353 rg (behostmexico.com/reloj-checador-be/) Tj .12549 .141176 .219608 rg (. Demo: ) Tj .031373 .454902 .482353 rg (demo de Reloj Be) Tj .12549 .141176 .219608 rg (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 93.7 cm
+q
+.12549 .141176 .219608 rg
+BT 1 0 0 1 0 31.8 Tm /F3+0 10.5 Tf 14.1 TL (Cuando un requerimiento de autoridad, una disposici\005n o una versi\005n de n\005mina exija otro formato, confirma la) Tj T* (documentaci\005n primaria vigente antes de entregar o importar. Las referencias normativas que aparecen en la) Tj T* (interfaz son par\003metros del sistema y requieren revisi\005n seg\004n el caso.) Tj T* ET
+Q
+Q
+ 
 
-/Info 134 0 R
-/Root 133 0 R
-/Size 210
->>
-startxref
-193297
-%%EOF
-133 1 obj
-<<
-/Outlines 135 0 R /PageMode /UseNone /Pages 170 0 R /Type /Catalog
- /AF [211 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 211 0 R] >> >> >>
+endstream
 endobj
 210 0 obj
 << /Length 24296 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
@@ -1861,13 +2919,221 @@ endobj
 << /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 210 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
 endobj
 xref
-133 1
-0000197718 00001 n 
-210 2
-0000197896 00000 n 
-0000222296 00000 n 
+0 212
+0000000000 65535 f 
+0000000015 00000 n 
+0000000088 00000 n 
+0000000195 00000 n 
+0000029325 00000 n 
+0000030852 00000 n 
+0000030979 00000 n 
+0000031107 00000 n 
+0000031234 00000 n 
+0000031362 00000 n 
+0000031489 00000 n 
+0000031618 00000 n 
+0000031746 00000 n 
+0000031875 00000 n 
+0000032003 00000 n 
+0000032132 00000 n 
+0000032260 00000 n 
+0000032389 00000 n 
+0000032517 00000 n 
+0000032646 00000 n 
+0000032774 00000 n 
+0000032903 00000 n 
+0000033030 00000 n 
+0000033420 00000 n 
+0000033548 00000 n 
+0000033677 00000 n 
+0000033805 00000 n 
+0000033934 00000 n 
+0000034062 00000 n 
+0000034191 00000 n 
+0000034319 00000 n 
+0000034448 00000 n 
+0000034576 00000 n 
+0000034705 00000 n 
+0000034833 00000 n 
+0000034963 00000 n 
+0000035092 00000 n 
+0000035222 00000 n 
+0000035351 00000 n 
+0000035481 00000 n 
+0000035608 00000 n 
+0000036003 00000 n 
+0000036129 00000 n 
+0000036409 00000 n 
+0000036535 00000 n 
+0000036815 00000 n 
+0000036941 00000 n 
+0000037221 00000 n 
+0000037347 00000 n 
+0000037627 00000 n 
+0000037753 00000 n 
+0000038033 00000 n 
+0000038159 00000 n 
+0000038439 00000 n 
+0000038565 00000 n 
+0000038845 00000 n 
+0000038971 00000 n 
+0000039251 00000 n 
+0000039377 00000 n 
+0000039657 00000 n 
+0000039783 00000 n 
+0000040063 00000 n 
+0000040189 00000 n 
+0000040469 00000 n 
+0000040595 00000 n 
+0000040875 00000 n 
+0000041001 00000 n 
+0000041281 00000 n 
+0000041407 00000 n 
+0000041687 00000 n 
+0000041813 00000 n 
+0000042093 00000 n 
+0000042219 00000 n 
+0000042499 00000 n 
+0000042625 00000 n 
+0000042905 00000 n 
+0000043031 00000 n 
+0000043311 00000 n 
+0000043437 00000 n 
+0000043717 00000 n 
+0000043843 00000 n 
+0000044123 00000 n 
+0000044249 00000 n 
+0000044529 00000 n 
+0000044655 00000 n 
+0000044935 00000 n 
+0000045061 00000 n 
+0000045341 00000 n 
+0000045467 00000 n 
+0000045747 00000 n 
+0000045873 00000 n 
+0000046153 00000 n 
+0000046279 00000 n 
+0000046559 00000 n 
+0000046685 00000 n 
+0000046965 00000 n 
+0000047091 00000 n 
+0000047371 00000 n 
+0000047497 00000 n 
+0000047777 00000 n 
+0000047903 00000 n 
+0000048184 00000 n 
+0000048311 00000 n 
+0000048593 00000 n 
+0000048720 00000 n 
+0000049002 00000 n 
+0000049129 00000 n 
+0000049411 00000 n 
+0000049538 00000 n 
+0000049820 00000 n 
+0000049947 00000 n 
+0000050229 00000 n 
+0000050356 00000 n 
+0000050523 00000 n 
+0000050713 00000 n 
+0000050926 00000 n 
+0000051232 00000 n 
+0000051359 00000 n 
+0000051570 00000 n 
+0000051755 00000 n 
+0000051969 00000 n 
+0000052275 00000 n 
+0000053055 00000 n 
+0000061739 00000 n 
+0000061970 00000 n 
+0000062658 00000 n 
+0000063442 00000 n 
+0000072293 00000 n 
+0000072521 00000 n 
+0000073214 00000 n 
+0000073977 00000 n 
+0000081292 00000 n 
+0000081526 00000 n 
+0000082370 00001 n 
+0000082548 00000 n 
+0000082848 00000 n 
+0000082926 00000 n 
+0000083028 00000 n 
+0000083151 00000 n 
+0000083271 00000 n 
+0000083400 00000 n 
+0000083524 00000 n 
+0000083648 00000 n 
+0000083784 00000 n 
+0000083907 00000 n 
+0000084044 00000 n 
+0000084176 00000 n 
+0000084300 00000 n 
+0000084427 00000 n 
+0000084557 00000 n 
+0000084687 00000 n 
+0000084815 00000 n 
+0000084942 00000 n 
+0000085062 00000 n 
+0000085187 00000 n 
+0000085312 00000 n 
+0000085431 00000 n 
+0000085558 00000 n 
+0000085686 00000 n 
+0000085810 00000 n 
+0000085942 00000 n 
+0000086072 00000 n 
+0000086201 00000 n 
+0000086326 00000 n 
+0000086452 00000 n 
+0000086579 00000 n 
+0000086712 00000 n 
+0000086843 00000 n 
+0000086968 00000 n 
+0000087099 00000 n 
+0000087216 00000 n 
+0000087562 00000 n 
+0000092691 00000 n 
+0000096791 00000 n 
+0000100365 00000 n 
+0000102978 00000 n 
+0000105998 00000 n 
+0000108536 00000 n 
+0000111835 00000 n 
+0000114099 00000 n 
+0000116723 00000 n 
+0000119360 00000 n 
+0000122144 00000 n 
+0000124832 00000 n 
+0000126789 00000 n 
+0000129969 00000 n 
+0000132531 00000 n 
+0000136205 00000 n 
+0000139305 00000 n 
+0000141942 00000 n 
+0000144122 00000 n 
+0000147097 00000 n 
+0000151133 00000 n 
+0000153698 00000 n 
+0000155898 00000 n 
+0000157973 00000 n 
+0000164955 00000 n 
+0000167995 00000 n 
+0000170923 00000 n 
+0000173627 00000 n 
+0000176050 00000 n 
+0000182106 00000 n 
+0000184175 00000 n 
+0000186254 00000 n 
+0000188352 00000 n 
+0000191235 00000 n 
+0000193420 00000 n 
+0000195624 00000 n 
+0000197416 00000 n 
+0000205143 00000 n 
+0000212782 00000 n 
+0000237182 00000 n 
 trailer
-<< /Size 212 /Root 133 1 R /Prev 193297 /ID [<f4192b2265b1612fbe4facbad73fdf06><f4192b2265b1612fbe4facbad73fdf06>] >>
+<< /Size 212 /Root 133 1 R >>
 startxref
-222494
+237380
 %%EOF

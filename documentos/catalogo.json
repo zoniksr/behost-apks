@@ -1,6 +1,6 @@
 {
   "schema": "behost-public-documents-v1",
-  "published_on": "2026-12-11",
+  "published_on": "2026-12-12",
   "files": [
     {
       "name": "Facturación Be Cloud · Manual v1.28.66",
@@ -55,16 +55,16 @@
       "filename": "Reloj_Be_Manual_de_Usuario_v1.3.194.pdf",
       "path": "documentos/reloj-checador-be/v1.3.194/Reloj_Be_Manual_de_Usuario_v1.3.194.pdf",
       "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/reloj-checador-be/v1.3.194/Reloj_Be_Manual_de_Usuario_v1.3.194.pdf",
-      "bytes": 222720,
-      "sha256": "f3c082706ed5ed6777c982e1a369f85b8d3a3b9bc89636b2899a2b1a370c5fdf"
+      "bytes": 241692,
+      "sha256": "106df9d775f19649bfeee2f00dc88014d6a9906cee3a24bfc767897f3d18234c"
     },
     {
       "name": "Reloj Be · Presentación",
       "filename": "Reloj_Be_Folleto_Comercial_Redisenado.pdf",
       "path": "documentos/reloj-checador-be/v1.3.194/Reloj_Be_Folleto_Comercial_Redisenado.pdf",
       "url": "https://raw.githubusercontent.com/zoniksr/behost-apks/main/documentos/reloj-checador-be/v1.3.194/Reloj_Be_Folleto_Comercial_Redisenado.pdf",
-      "bytes": 545813,
-      "sha256": "b5871c7ca2e8159424292403622b354e20e3f9ec474854bead5f9de2a66a9516"
+      "bytes": 587289,
+      "sha256": "1728efc3a73c9609e8756b412af686ef765e324ba7d2225dd0e9458365d05dae"
     }
   ]
 }
