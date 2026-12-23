@@ -1,0 +1,187 @@
+name: Contabilidad Be v169 R22 - Windows x64 estable
+on:
+  push:
+    branches: ['release/contabilidad-be-v169-r22']
+    paths:
+      - '.github/workflows/contabilidad-be-v169-r22-estable.yml'
+      - 'release/contabilidad-be-v169-r22/**'
+permissions:
+  contents: read
+concurrency:
+  group: publicar-contabilidad-be-169-r22
+  cancel-in-progress: false
+env:
+  ASSET_PATH: release/contabilidad-be-v169-r22
+  FILE: Contabilidad_Be_v169_R22_Windows_x64.exe
+  EXPECTED_SHA: 7685f3aae270baa94767dbe8954985c03c14d64b0318e51274d35277f4565542
+jobs:
+  windows:
+    if: github.repository == 'zoniksr/behost-apks'
+    strategy:
+      fail-fast: false
+      matrix:
+        escenario: [limpia, desde_R21]
+    env:
+      ESCENARIO: ${{ matrix.escenario }}
+    runs-on: windows-2022
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: release/contabilidad-be-v169-r22
+          sparse-checkout-cone-mode: false
+      - name: Comprobar instalación, reinstalación y arranque de la demo
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $exe = (Resolve-Path -LiteralPath "$env:ASSET_PATH/$env:FILE").Path
+          $root = Join-Path $env:LOCALAPPDATA 'BeHost\ContabilidadBeWeb'
+          $installed = Join-Path $root 'Contabilidad_Be_Web.exe'
+          $log = Join-Path $root '.install_v169_r22.tmp'
+          if ((Get-FileHash $exe -Algorithm SHA256).Hash -ne $env:EXPECTED_SHA -or (Get-Item $exe).Length -ne 8424448) { throw 'El EXE no corresponde a la entrega.' }
+          if (Test-Path -LiteralPath $root) { throw 'Se necesita un equipo de pruebas limpio.' }
+          $env:PLAYWRIGHT_SKIP_BROWSER_GC = '1'
+          $env:PIP_DISABLE_PIP_VERSION_CHECK = '1'
+          $env:PYTHONUTF8 = '1'
+          function Test-ContabilidadBe {
+              param([string]$FilePath, [string[]]$Options, [int]$Seconds, [string]$version = 'v169-r22', [string]$checksum = $env:EXPECTED_SHA)
+              $start = @{FilePath=$FilePath;PassThru=$true}
+              if ($Options) { $start.ArgumentList=$Options }
+              $process = Start-Process @start
+              $limit = [datetime]::UtcNow.AddSeconds($Seconds)
+              $last = ''
+              while (-not $process.WaitForExit(3000)) {
+                  if (Test-Path -LiteralPath $root) {
+                      $progress = Get-ChildItem -Path $root -File -Filter '.install_*.txt' -Force | Select-Object -First 1
+                      if ($progress) {
+                          $status = (Get-Content -LiteralPath $progress.FullName -TotalCount 2 -ErrorAction SilentlyContinue) -join ' '
+                          if ($status -and $last -ne $status) { Write-Host $status; $last = $status }
+                      }
+                      if (Test-Path -LiteralPath $log) {
+                          $issue = Select-String -LiteralPath $log -Pattern '\] ERROR |^ERROR ' -ErrorAction SilentlyContinue
+                          if ($issue) { Get-Content $log -Tail 12; throw 'Falló el instalador de Windows.' }
+                      }
+                  }
+                  if ([datetime]::UtcNow -gt $limit) {
+                      if (Test-Path -LiteralPath $log) { Get-Content $log -Tail 12 }
+                      throw 'Se agotó el tiempo de arranque en Windows.'
+                  }
+              }
+              if ($process.ExitCode -ne 0) { throw 'Terminación inesperada.' }
+              if ((Get-FileHash $installed -Algorithm SHA256).Hash -ne $checksum) { throw 'Iniciador diferente.' }
+              if (-not (Test-Path (Join-Path $root 'Desinstalar_Contabilidad_Be_Web.exe'))) { throw 'Falta el desinstalador.' }
+              if (-not (Test-Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\BeHost.ContabilidadBe')) { throw 'Falta el registro de Windows.' }
+              $shell = New-Object -ComObject WScript.Shell
+              foreach ($folder in @('Desktop','Programs')) {
+                  $link = Join-Path $shell.SpecialFolders.Item($folder) 'Contabilidad Be.lnk'
+                  if (-not (Test-Path -LiteralPath $link)) { throw "No existe el acceso de $folder." }
+                  $shortcut = $shell.CreateShortcut($link)
+                  if ($shortcut.TargetPath -ne $installed -or $shortcut.Arguments -ne '--launch') { throw 'Acceso incorrecto.' }
+              }
+              $url = $null
+              foreach ($port in 8765..8785) {
+                  try {
+                      $testUrl = "http://127.0.0.1:$port"
+                      $health = Invoke-RestMethod "$testUrl/health" -TimeoutSec 3
+                      if ($health.ok -and $health.sat_engine_intact -and $health.version -eq $version) { $url = $testUrl;break }
+                  } catch { continue }
+              }
+              if (-not $url) { throw 'El servidor o el motor SAT no pasaron el control de estado.' }
+              $startup = Invoke-RestMethod "$url/api/startup-ready" -TimeoutSec 15
+              $state = Invoke-RestMethod "$url/api/state" -TimeoutSec 30
+              if (-not $startup.ok -or -not $state.ok -or $state.license.mode -ne 'trial' -or $state.license.days -ne 30) { throw 'No se verificó la demo de 30 días.' }
+              $script:appUrl = $url
+              if ($script:withSample) {
+                  if ($state.profiles.Count -ne 1 -or $state.active_rfc -ne 'AAA010101AAA') { throw 'No se conservó el RFC sintético.' }
+                  Write-Host 'RFC de prueba conservado al cambiar de versión.'
+              } elseif ($state.profiles.Count -ne 0) { throw 'El perfil de pruebas no está vacío.' }
+              if ($version -eq 'v169-r22') {
+                  $cfg = Invoke-RestMethod "$url/api/updates" -TimeoutSec 20
+                  if ($cfg.current -ne $version -or -not $cfg.automatic) { throw 'Falta el canal de actualizaciones.' }
+                  $reglas = Invoke-RestMethod "$url/api/fiscal/reference?year=2027" -TimeoutSec 20
+                  if ($reglas.reference.limit -ne 5000000 -or $reglas.reference.complete -ne $false) { throw 'Reglas por ejercicio incorrectas.' }
+                  if ($script:withSample) {
+                      $alerts = Invoke-RestMethod "$url/api/profiles/AAA010101AAA/preventive-alerts?period=2027-01" -TimeoutSec 20
+                      if (-not $alerts.ok -or $alerts.attention -lt 1) { throw 'No se recibieron las alertas preventivas.' }
+                  }
+                  Write-Host 'Actualizaciones y alcance por ejercicio confirmados.'
+              }
+              Write-Host 'Inicio, superficie local, accesos, SAT y demo correctos.'
+              return $state.license.started
+          }
+          $script:withSample = $false
+          if ($env:ESCENARIO -eq 'desde_R21') {
+              $previous = Join-Path $env:RUNNER_TEMP 'Contabilidad_Be_v169_R21_Windows_x64.exe'
+              $priorSha = '3ef0a6c368682daad2d194e1c4db7e5c88e344fa3748b0428175259822959fb8'
+              Invoke-WebRequest -Uri 'https://github.com/zoniksr/behost-apks/releases/download/contabilidad-be-v169-r21/Contabilidad_Be_v169_R21_Windows_x64.exe' -OutFile $previous -TimeoutSec 180
+              if ((Get-FileHash $previous -Algorithm SHA256).Hash -ne $priorSha) { throw 'No se validó R21.' }
+              $priorStart = Test-ContabilidadBe -FilePath $previous -Seconds 670 -version 'v169-r21' -checksum $priorSha
+              $sample = Invoke-RestMethod "$script:appUrl/api/profiles" -Method Post -ContentType 'application/json' -Body '{"rfc":"AAA010101AAA","name":"Prueba local R21"}'
+              if (-not $sample.ok) { throw 'No se creó el perfil ficticio.' }
+              $script:withSample = $true
+          }
+          $first = Test-ContabilidadBe -FilePath $exe -Seconds 670
+          if ($script:withSample -and $first -ne $priorStart) { throw 'Se reinició la demo al actualizar.' }
+          if (-not $first) { throw 'Falta la fecha de inicio.' }
+          $again = Test-ContabilidadBe -FilePath $exe -Seconds 300
+          if ($again -ne $first) { throw 'Cambió la fecha de la demo.' }
+          $shortcutStart = Test-ContabilidadBe -FilePath $installed -Options @('--launch') -Seconds 180
+          if ($shortcutStart -ne $first) { throw 'Cambió la fecha al reabrir.' }
+
+
+          $headers = @{Origin=$script:appUrl; 'X-Be-Action'='updates'}
+          $action = Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $headers -ContentType 'application/json' -Body '{"action":"check"}'
+          for ($i=0; $i -lt 65; $i++) {
+              Start-Sleep -Seconds 1
+              $live = Invoke-RestMethod "$script:appUrl/api/updates"
+              if ($live.checked -and -not $live.busy) { break }
+          }
+          if (-not $live.checked -or $live.busy -or $live.ready) { throw 'Respuesta de actualizaciones incorrecta.' }
+          if ($live.error) { Write-Warning "El canal se encuentra temporalmente fuera de línea. $($live.error)" }
+          else { Write-Host 'Consulta del catálogo real de GitHub correcta.' }
+          $off = Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $headers -ContentType 'application/json' -Body '{"action":"configure","automatic":false}'
+          if ($off.automatic) { throw 'No se pudo activar el modo manual.' }
+          $on = Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $headers -ContentType 'application/json' -Body '{"action":"configure","automatic":true}'
+          if (-not $on.automatic) { throw 'No se pudo activar el modo automático.' }
+  publicar:
+    needs: windows
+    if: github.repository == 'zoniksr/behost-apks'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: release/contabilidad-be-v169-r22
+          sparse-checkout-cone-mode: false
+      - name: Verificar SHA-256 y publicar la versión estable
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: zoniksr/behost-apks
+          TAG: contabilidad-be-v169-r22
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$ASSET_PATH"
+          test "$(stat -c %s "$FILE")" = 8424448
+          printf '%s  %s\n' "$EXPECTED_SHA" "$FILE" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          mkdir -p "$RUNNER_TEMP/comparar"
+          if gh api "repos/$GH_REPO/releases/tags/$TAG" > "$RUNNER_TEMP/estado.json" 2> "$RUNNER_TEMP/consulta.err"; then
+            jq -e --arg file "$FILE" --arg sha "sha256:$EXPECTED_SHA" '.draft==false and .prerelease==false and any(.assets[]; .name==$file and .state=="uploaded" and .digest==$sha)' "$RUNNER_TEMP/estado.json"
+            echo 'Versión estable existente. No se reemplaza.'
+            exit 0
+          fi
+          grep -q 'HTTP 404' "$RUNNER_TEMP/consulta.err" || { cat "$RUNNER_TEMP/consulta.err"; exit 1; }
+          gh release create "$TAG" "$FILE" SHA256SUMS.txt --repo "$GH_REPO" --target "$GITHUB_SHA" --draft --latest=false --title 'Contabilidad Be v169 R22 | Windows x64' --notes-file NOTAS.md
+          gh release download "$TAG" --repo "$GH_REPO" --dir "$RUNNER_TEMP/comparar" --pattern "$FILE" --pattern 'SHA256SUMS.txt'
+          cmp "$FILE" "$RUNNER_TEMP/comparar/$FILE"
+          cmp SHA256SUMS.txt "$RUNNER_TEMP/comparar/SHA256SUMS.txt"
+          gh release edit "$TAG" --repo "$GH_REPO" --draft=false --prerelease=false --latest=false
+          gh api "repos/$GH_REPO/releases/tags/$TAG" > "$RUNNER_TEMP/publicado.json"
+          jq -e --arg file "$FILE" --arg sha "sha256:$EXPECTED_SHA" '.draft==false and .prerelease==false and (.assets|length)==2 and any(.assets[]; .name==$file and .size==8424448 and .state=="uploaded" and .digest==$sha)' "$RUNNER_TEMP/publicado.json"
+          jq -r '.html_url, .assets[].browser_download_url' "$RUNNER_TEMP/publicado.json"
