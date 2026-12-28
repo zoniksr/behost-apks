@@ -1,0 +1,9 @@
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:pago20="http://www.sat.gob.mx/Pagos20" Version="4.0" Fecha="2026-11-11T13:14:00" Serie="P" Folio="00300" TipoDeComprobante="P" Moneda="XXX" SubTotal="0" Total="0">
+    <cfdi:Emisor Rfc="AAA010101AAA" Nombre="Servicios Ámbar" RegimenFiscal="601"/>
+    <cfdi:Receptor Rfc="CCC010101CCC" Nombre="Comercial Peña" RegimenFiscalReceptor="601" UsoCFDI="CP01"/>
+    <cfdi:Conceptos><cfdi:Concepto ClaveProdServ="84111506" Cantidad="1" Descripcion="Pago" ValorUnitario="0" Importe="0" ObjetoImp="01"/></cfdi:Conceptos>
+    <cfdi:Complemento><pago20:Pagos Version="2.0"><pago20:Totales MontoTotalPagos="151.23"/>
+    <pago20:Pago FechaPago="2026-11-10T09:00:00" MonedaP="MXN" Monto="151.23" FormaDePagoP="03" NumOperacion="000070">
+    <pago20:DoctoRelacionado IdDocumento="00000004-1223-4DA5-BF86-611234567890" MonedaDR="MXN" NumParcialidad="1" ImpSaldoAnt="1160" ImpPagado="100" ImpSaldoInsoluto="1060" ObjetoImpDR="01"/>
+    <pago20:DoctoRelacionado IdDocumento="00000005-1223-4DA5-BF86-611234567890" MonedaDR="MXN" NumParcialidad="1" ImpSaldoAnt="1160" ImpPagado="51.23" ImpSaldoInsoluto="1108.77" ObjetoImpDR="01"/>
+    </pago20:Pago></pago20:Pagos><tfd:TimbreFiscalDigital UUID="00000003-1223-4DA5-BF86-611234567890" FechaTimbrado="2026-11-11T13:15:00"/></cfdi:Complemento></cfdi:Comprobante>

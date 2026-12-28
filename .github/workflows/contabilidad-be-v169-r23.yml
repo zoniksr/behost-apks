@@ -152,3 +152,58 @@ jobs:
 
           "Validación de instalación $env:ESCENARIO OK. Versión $($live.current), demo 30 días, accesos y arranque, integridad del motor SAT, alertas y preferencias de actualización." >> $env:GITHUB_STEP_SUMMARY
           "URL=$script:appUrl" >> $env:GITHUB_ENV
+      - name: Generar los cinco archivos en la aplicación instalada y verificar las cifras
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONUTF8 = '1'
+          $env:PIP_DISABLE_PIP_VERSION_CHECK = '1'
+          $folder = Join-Path $env:RUNNER_TEMP "Salidas-R23"
+          $docs = [Environment]::GetFolderPath('MyDocuments')
+          $qa = Join-Path $env:GITHUB_WORKSPACE "$env:ASSET_PATH/qa"
+          python -m pip install --quiet --only-binary=:all: --target "$env:RUNNER_TEMP/lector" python-calamine==0.11.0
+          if ($LASTEXITCODE) { throw 'No se instaló el lector.' }
+          $env:PYTHONPATH = "$env:RUNNER_TEMP/lector"
+          python "$qa/prueba.py" "$env:URL" "$docs" "$folder"
+          if ($LASTEXITCODE) { throw 'Falló la verificación de las exportaciones.' }
+          "Archivos comprobados con Calamine y lector NG independiente. 3 pólizas, 8 movimientos, 5 UUID, 2471.23 MXN por lado. Historial idéntico." >> $env:GITHUB_STEP_SUMMARY
+          if ([type]::GetTypeFromProgID('Excel.Application')) {
+            $app = New-Object -ComObject Excel.Application
+            try {
+              $app.Visible = $false
+              $app.DisplayAlerts = $false
+              $app.AutomationSecurity = 3
+              foreach ($file in (Get-ChildItem -Path $folder -Filter '*.xlsx')) {
+                $book = $app.Workbooks.Open($file.FullName,0,$true)
+                if (!$book -or !$book.Sheets.Count) { throw 'Fallo al abrir un libro en Excel' }
+                $book.Close($false)
+              }
+            } finally { $app.Quit() }
+            Write-Host '4 libros abiertos con Microsoft Excel.'
+          } else { Write-Host 'Microsoft Excel de escritorio ausente. Se usará el SDK de Microsoft.' }
+      - name: Validar cada libro con Microsoft Open XML SDK
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $qa = Join-Path $env:GITHUB_WORKSPACE "$env:ASSET_PATH/qa"
+          $folder = Join-Path $env:RUNNER_TEMP "Salidas-R23"
+          Set-Location $env:RUNNER_TEMP
+          dotnet new console --no-restore --output LectorOffice
+          if ($LASTEXITCODE) { throw 'No se pudo preparar .NET.' }
+          Set-Location LectorOffice
+          Copy-Item "$qa/validar.cs" ./Program.cs -Force
+          dotnet add package DocumentFormat.OpenXml --version 3.3.0 --source https://api.nuget.org/v3/index.json
+          if ($LASTEXITCODE) { throw 'No se encontró Open XML SDK.' }
+          dotnet run --no-restore -- "$folder"
+          if ($LASTEXITCODE) { throw 'Falló la validación Open XML.' }
+          "Cuatro libros validados por Microsoft Open XML SDK 3.3.0" >> $env:GITHUB_STEP_SUMMARY
+      - name: Guardar solo archivos sintéticos de Windows
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: R23-Windows-${{ matrix.escenario }}
+          path: |
+            ${{ runner.temp }}/Salidas-R23/*.xlsx
+            ${{ runner.temp }}/Salidas-R23/*.txt
+            ${{ runner.temp }}/Salidas-R23/XML_sinteticos/*.xml
+          if-no-files-found: error
+          retention-days: 14
