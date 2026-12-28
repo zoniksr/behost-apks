@@ -1,0 +1,74 @@
+name: Contabilidad Be R23 - Prueba del formulario de Windows Forms
+on:
+  push:
+    branches: [release/contabilidad-be-v169-r23]
+    paths: ['.github/workflows/contabilidad-be-v169-r23-formulario.yml']
+permissions:
+  contents: read
+jobs:
+  formulario:
+    runs-on: windows-2022
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: release/contabilidad-be-v169-r23
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Renderizar el componente del instalador en Windows con avance simulado
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:BE_EXE=(Resolve-Path 'release/contabilidad-be-v169-r23/Contabilidad_Be_v169_R23_Windows_x64.exe').Path
+          if ((Get-FileHash $env:BE_EXE).Hash -ne '38a4f1cc4b061b5de4a67967e2abad1443a3d6b30dc8b9d18162d75c22e37a4c') { throw 'Falta la R23 aprobada.' }
+          $env:BE_PARENT=[string]$PID
+          $env:BE_PROGRESS=Join-Path $env:RUNNER_TEMP 'avance-formulario.txt'
+          $env:BE_OUTPUT=Join-Path $env:RUNNER_TEMP 'Formulario-R23.png'
+          @('62','Dependencias de Contabilidad Be completas','RUNNING') | Set-Content -Encoding UTF8 $env:BE_PROGRESS
+          # Obtener únicamente el logotipo del paquete Win64 publicado.
+          $archive=[IO.File]::ReadAllBytes($env:BE_EXE)
+          Add-Type -AssemblyName System.IO.Compression
+          # Los offsets y SHA corresponden a la compilación exacta ya comprobada.
+          $packed=[IO.MemoryStream]::new($archive,6470240,1555593,$false)
+          if ((Get-FileHash -InputStream $packed).Hash -ne 'a66239a79d932b6c3d8c0b13f6512d697b161436c3dfa1e0bbf82a49150b45ec') {throw 'Paquete incorrecto'}
+          $packed.Position=0
+          $zip=[IO.Compression.ZipArchive]::new($packed,[IO.Compression.ZipArchiveMode]::Read)
+          $img=$zip.GetEntry('webapp/static/cb-icon-192.png').Open()
+          $dest=[IO.File]::Create($env:BE_PROGRESS+'.png')
+          $img.CopyTo($dest)
+          $img.Dispose()
+          $dest.Dispose()
+          $zip.Dispose()
+          if ((Get-FileHash ($env:BE_PROGRESS+'.png')).Hash -ne '8dda1651124378cd3fe26d9b61d912d50aef42441aa413d999348374ef742b51') {throw 'Logo distinto'}
+          $ui=[IO.MemoryStream]::new($archive,3803019,3980,$false)
+          if ((Get-FileHash -InputStream $ui).Hash -ne '59550b31abc929c7fb933cac5432e2dd4970e1a9f93f3d376f5bfe455f5fe86e') {throw 'Interfaz distinta'}
+          $source=[Text.Encoding]::UTF8.GetString($ui.ToArray())
+          $ui.Dispose()
+          # Observar la ventana en su propio proceso, sin leer otras aplicaciones.
+          $observer=@'
+          $qa = New-Object Windows.Forms.Timer
+          $qa.Interval=1700
+          $qa.Add_Tick({
+            $qa.Stop()
+            $bmp=[Drawing.Bitmap]::new($form.Width,$form.Height)
+            $form.DrawToBitmap($bmp,[Drawing.Rectangle]::new(0,0,$form.Width,$form.Height))
+            $bmp.Save($env:BE_OUTPUT,[Drawing.Imaging.ImageFormat]::Png)
+            $bmp.Dispose()
+            Write-Host "Visible=$($form.Visible), progreso=$($bar.Value), logo=$($logo.Image.Width), versión=$($version.Text)"
+            $form.Close()
+          })
+          $qa.Start()
+          '@
+          $test=$source.Replace('$clock.Start()',('$clock.Start()'+[Environment]::NewLine+$observer))
+          try {
+              . ([scriptblock]::Create($test))
+          } catch {
+              Write-Host "Fallo de formulario en el renglón $($_.InvocationInfo.ScriptLineNumber) - $($_.Exception.Message)"
+              exit 1
+          }
+          if (!(Test-Path $env:BE_OUTPUT)) {throw 'No se generó la vista de prueba.'}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Formulario-R23
+          path: ${{ runner.temp }}/Formulario-R23.png
+          retention-days: 7
