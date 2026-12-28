@@ -1,47 +1,88 @@
-name: Contabilidad Be v169 R23 - Ciclo de instalación y conservación de datos
+name: Contabilidad Be v169 R23 - Estable Windows x64
 on:
   push:
     branches: [release/contabilidad-be-v169-r23]
+    paths: ['.github/workflows/contabilidad-be-v169-r23.yml', 'release/contabilidad-be-v169-r23/NOTAS.md']
 permissions:
   contents: read
 concurrency:
-  group: validar-desinstalacion-contabilidad-be-169-r23
+  group: publicar-contabilidad-be-169-r23
   cancel-in-progress: false
 env:
   ASSET_PATH: release/contabilidad-be-v169-r23
   FILE: Contabilidad_Be_v169_R23_Windows_x64.exe
   EXPECTED_SHA: 38a4f1cc4b061b5de4a67967e2abad1443a3d6b30dc8b9d18162d75c22e37a4c
 jobs:
-  windows:
+  publicar:
     if: github.repository == 'zoniksr/behost-apks'
-    strategy:
-      fail-fast: false
-      matrix:
-        escenario: [limpia]
-    env:
-      ESCENARIO: ${{ matrix.escenario }}
-    runs-on: windows-2022
-    timeout-minutes: 28
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      actions: read
+      contents: write
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
           sparse-checkout: release/contabilidad-be-v169-r23
           sparse-checkout-cone-mode: false
-      - name: Identificar aplicaciones de escritorio disponibles
-        shell: pwsh
+      - name: Verificar SHA-256 y publicar la versión estable
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: zoniksr/behost-apks
+          TAG: contabilidad-be-v169-r23
+        shell: bash
         run: |
-          $excel = [bool][type]::GetTypeFromProgID('Excel.Application')
-          Write-Host "Excel COM = $excel"
-          $apps = @(Get-ItemProperty 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*','HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*','HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue | Where-Object DisplayName -Match 'Aspel|\bCOI\b|CONTPAQ|Microsoft Excel|Microsoft 365 Apps' | Select-Object -ExpandProperty DisplayName)
-          $apps | Write-Host
-          "Excel COM = $excel, instalaciones de COI, CONTPAQi o Microsoft Office detectadas = $($apps.Count)" >> $env:GITHUB_STEP_SUMMARY
-      - name: Comprobar instalación, reinstalación y arranque de la demo
+          set -euo pipefail
+          umask 077
+          # Los dos controles ejecutaron exactamente el binario que se distribuirá.
+          verify_run() {
+            local run="$1" commit="$2"
+            gh api "repos/$GH_REPO/actions/runs/$run" | jq -e --arg head "$commit" '.event=="push" and .head_branch=="release/contabilidad-be-v169-r23" and .head_sha==$head and .status=="completed" and .conclusion=="success"'
+            gh api "repos/$GH_REPO/git/trees/$commit?recursive=1" | jq -e --arg path "$ASSET_PATH/$FILE" --arg blob "$(git hash-object "$ASSET_PATH/$FILE")" '.truncated==false and any(.tree[]; .path==$path and .sha==$blob and .size==8438784)'
+          }
+          verify_run 52356539593 012b09d9f5a1e288ae11feec6fa639c7bee2f274
+          verify_run 52356913822 25f767ae9fd294ebdee111e6413d1788e3bfbed5
+          cd "$ASSET_PATH"
+          test "$(stat -c %s "$FILE")" = 8438784
+          printf '%s  %s\n' "$EXPECTED_SHA" "$FILE" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          mkdir -p "$RUNNER_TEMP/comparar"
+          if gh api "repos/$GH_REPO/releases/tags/$TAG" > "$RUNNER_TEMP/estado.json" 2> "$RUNNER_TEMP/consulta.err"; then
+            jq -e --arg file "$FILE" --arg sha "sha256:$EXPECTED_SHA" '.draft==false and .prerelease==false and any(.assets[]; .name==$file and .state=="uploaded" and .digest==$sha)' "$RUNNER_TEMP/estado.json"
+            echo 'Versión estable existente. No se reemplaza.'
+            exit 0
+          fi
+          grep -q 'HTTP 404' "$RUNNER_TEMP/consulta.err" || { cat "$RUNNER_TEMP/consulta.err"; exit 1; }
+          gh release create "$TAG" "$FILE" SHA256SUMS.txt --repo "$GH_REPO" --target "$GITHUB_SHA" --draft --latest=false --title 'Contabilidad Be v169 R23 | Windows x64' --notes-file NOTAS.md
+          gh release download "$TAG" --repo "$GH_REPO" --dir "$RUNNER_TEMP/comparar" --pattern "$FILE" --pattern 'SHA256SUMS.txt'
+          cmp "$FILE" "$RUNNER_TEMP/comparar/$FILE"
+          cmp SHA256SUMS.txt "$RUNNER_TEMP/comparar/SHA256SUMS.txt"
+          gh release edit "$TAG" --repo "$GH_REPO" --draft=false --prerelease=false --latest=false
+          gh api "repos/$GH_REPO/releases/tags/$TAG" > "$RUNNER_TEMP/publicado.json"
+          jq -e --arg file "$FILE" --arg sha "sha256:$EXPECTED_SHA" '.draft==false and .prerelease==false and (.assets|length)==2 and any(.assets[]; .name==$file and .size==8438784 and .state=="uploaded" and .digest==$sha)' "$RUNNER_TEMP/publicado.json"
+          jq -r '.html_url, .assets[].browser_download_url' "$RUNNER_TEMP/publicado.json"
+  actualizar_desde_la_R22:
+    needs: publicar
+    if: github.repository == 'zoniksr/behost-apks'
+    strategy:
+      fail-fast: false
+      matrix:
+        escenario: [desde_R22]
+    env:
+      ESCENARIO: ${{ matrix.escenario }}
+    runs-on: windows-2022
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: release/contabilidad-be-v169-r23
+          sparse-checkout-cone-mode: false
+      - name: Probar el actualizador de R22, el respaldo y la R23 publicada en GitHub
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          . "$env:ASSET_PATH/qa/interfaz.ps1"
-          $script:sawForm = $false
           $exe = (Resolve-Path -LiteralPath "$env:ASSET_PATH/$env:FILE").Path
           $root = Join-Path $env:LOCALAPPDATA 'BeHost\ContabilidadBeWeb'
           $installed = Join-Path $root 'Contabilidad_Be_Web.exe'
@@ -59,7 +100,6 @@ jobs:
               $limit = [datetime]::UtcNow.AddSeconds($Seconds)
               $last = ''
               while (-not $process.WaitForExit(3000)) {
-                  if (!$script:sawForm) { Test-ProgressWindow }
                   if (Test-Path -LiteralPath $root) {
                       $progress = Get-ChildItem -Path $root -File -Filter '.install_*.txt' -Force | Select-Object -First 1
                       if ($progress) {
@@ -119,58 +159,102 @@ jobs:
               return $state.license.started
           }
           $script:withSample = $false
-          $first = Test-ContabilidadBe -FilePath $exe -Seconds 670
-          if ($script:withSample -and $first -ne $priorStart) { throw 'Se reinició la demo al actualizar.' }
-          if (-not $first) { throw 'Falta la fecha de inicio.' }
-          $again = Test-ContabilidadBe -FilePath $exe -Seconds 300
-          if ($again -ne $first) { throw 'Cambió la fecha de la demo.' }
-          $shortcutStart = Test-ContabilidadBe -FilePath $installed -Options @('--launch') -Seconds 180
-          if ($shortcutStart -ne $first) { throw 'Cambió la fecha al reabrir.' }
-
-
-          $headers = @{Origin=$script:appUrl; 'X-Be-Action'='updates'}
-          $action = Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $headers -ContentType 'application/json' -Body '{"action":"check"}'
-          for ($i=0; $i -lt 65; $i++) {
-              Start-Sleep -Seconds 1
-              $live = Invoke-RestMethod "$script:appUrl/api/updates"
-              if ($live.checked -and -not $live.busy) { break }
+          if ($env:ESCENARIO -eq 'desde_R22') {
+              $previous = Join-Path $env:RUNNER_TEMP 'Contabilidad_Be_v169_R22_Windows_x64.exe'
+              $priorSha = '7685f3aae270baa94767dbe8954985c03c14d64b0318e51274d35277f4565542'
+              Invoke-WebRequest -Uri 'https://github.com/zoniksr/behost-apks/releases/download/contabilidad-be-v169-r22/Contabilidad_Be_v169_R22_Windows_x64.exe' -OutFile $previous -TimeoutSec 180
+              if ((Get-FileHash $previous -Algorithm SHA256).Hash -ne $priorSha) { throw 'No se validó R22.' }
+              $priorStart = Test-ContabilidadBe -FilePath $previous -Seconds 670 -version 'v169-r22' -checksum $priorSha
+              $sample = Invoke-RestMethod "$script:appUrl/api/profiles" -Method Post -ContentType 'application/json' -Body '{"rfc":"AAA010101AAA","name":"Prueba local R22"}'
+              if (-not $sample.ok) { throw 'No se creó el perfil ficticio.' }
+              $script:withSample = $true
           }
-          if (-not $live.checked -or $live.busy -or $live.ready) { throw 'Respuesta de actualizaciones incorrecta.' }
-          if ($live.error) { throw "El canal se encuentra temporalmente fuera de línea. $($live.error)" }
-          else { Write-Host 'Consulta del catálogo real de GitHub correcta.' }
-          $off = Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $headers -ContentType 'application/json' -Body '{"action":"configure","automatic":false}'
-          if ($off.automatic) { throw 'No se pudo activar el modo manual.' }
-          $on = Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $headers -ContentType 'application/json' -Body '{"action":"configure","automatic":true}'
-          if (-not $on.automatic) { throw 'No se pudo activar el modo automático.' }
-
-          "Validación de instalación $env:ESCENARIO OK. Versión $($live.current), demo 30 días, accesos y arranque, integridad del motor SAT, alertas y preferencias de actualización." >> $env:GITHUB_STEP_SUMMARY
-          "URL=$script:appUrl" >> $env:GITHUB_ENV
-          if (!$script:sawForm) { Write-Warning 'El runner no proporcionó las etiquetas visibles del formulario. Se comprobó el avance por el registro.' }
-          $sample = Invoke-RestMethod "$script:appUrl/api/profiles" -Method Post -ContentType 'application/json' -Body '{"rfc":"AAA010101AAA","name":"Prueba efimera de Windows"}'
-          if (-not $sample.ok) { throw 'No se creó el perfil ficticio.' }
-          $script:withSample = $true
-          $docs=Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Contabilidad Be'
-          $company=Join-Path $docs 'RFCs\AAA010101AAA'
-          $null=New-Item $company -ItemType Directory -Force
-          $marker=Join-Path $company 'prueba-r23.txt'
-          'CONSERVAR-R23' | Set-Content $marker
-          $markerDigest=(Get-FileHash $marker).Hash
-          $key='HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\BeHost.ContabilidadBe'
-          Confirm-TestRemoval $root 7
-          if (!(Test-Path $installed) -or !(Test-Path $key)) {throw 'Cancelar quitó la aplicación.'}
-          Confirm-TestRemoval $root 6
-          for ($n=0;$n -lt 100;$n++) {
-              if (!(Test-Path $root) -and !(Test-Path $key)) {break}
-              Start-Sleep -Milliseconds 600
+          $hdr = @{Origin=$script:appUrl; 'X-Be-Action'='updates'}
+          $ready = $false
+          foreach ($attempt in 1..4) {
+              if ($attempt -gt 1) {
+                  $req = Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $hdr -ContentType 'application/json' -Body '{"action":"check"}'
+              }
+              foreach ($n in 1..35) {
+                  Start-Sleep -Seconds 2
+                  $channel = Invoke-RestMethod "$script:appUrl/api/updates"
+                  if ($channel.ready -and !$channel.busy) { $ready=$true; break }
+              }
+              if ($ready) { break }
+              Write-Host "Consultando de nuevo tras la publicación. $($channel.error)"
           }
-          if ((Test-Path $root) -or (Test-Path $key)) {throw 'No se terminó de quitar la instalación o su entrada de Windows.'}
-          $shell=New-Object -ComObject WScript.Shell
-          foreach ($part in @('Desktop','Programs')) {
-              if (Test-Path (Join-Path $shell.SpecialFolders.Item($part) 'Contabilidad Be.lnk')) {throw 'Quedó un acceso directo.'}
+          if (!$ready -or !$channel.automatic -or $channel.current -ne 'v169-r22' -or $channel.version -ne 'v169-r23') { throw 'La R22 no detectó la R23.' }
+          $staged = Join-Path $root 'Updates\Contabilidad_Be_Update.exe'
+          if ((Get-FileHash -LiteralPath $staged).Hash -ne $env:EXPECTED_SHA) { throw 'El instalador descargado no coincide con el probado.' }
+          Write-Host 'La R22 detectó y descargó el EXE oficial R23. SHA-256 correcto.'
+          try {
+              Add-Type -AssemblyName System.Drawing
+              Add-Type -TypeDefinition @'
+          using System;
+          using System.Runtime.InteropServices;
+          public static class Progreso {
+              [DllImport("user32.dll",CharSet=CharSet.Unicode)] public static extern IntPtr FindWindow(IntPtr cls, string title);
+              [DllImport("user32.dll")] public static extern bool PrintWindow(IntPtr hwnd, IntPtr dc, uint flags);
+              [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr h);
           }
-          if ((Get-FileHash $marker).Hash -ne $markerDigest) {throw 'Cambió el archivo de la empresa ficticia.'}
-          Write-Host 'Desinstalación verificada. Los documentos de la empresa se conservaron.'
-          $restored=Test-ContabilidadBe -FilePath $exe -Seconds 670
-          if ($restored -ne $first -or (Get-FileHash $marker).Hash -ne $markerDigest) {throw 'Cambió la demo o un documento después de desinstalar y reinstalar.'}
-          Write-Host 'Reinstalación posterior correcta. RFC, documentos y fecha de demo conservados.'
-          "Quitar y reinstalar OK. Se probaron cancelar, confirmar, borrar registro y accesos, conservar documentos, RFC y fecha inicial de la demo." >> $env:GITHUB_STEP_SUMMARY
+          '@
+          } catch {Write-Warning "No se puede leer la ventana en este equipo de pruebas."}
+          $script:picture=$false
+          function Read-NativeProgress {
+              if ($script:picture) { return }
+              try {
+                  $hw=[Progreso]::FindWindow([IntPtr]::Zero,'Instalando sistema   ·   Contabilidad Be')
+                  if ($hw -eq [IntPtr]::Zero -or ![Progreso]::IsWindowVisible($hw)) {return}
+                  $bmp=New-Object System.Drawing.Bitmap 592,355
+                  $graphics=[Drawing.Graphics]::FromImage($bmp)
+                  $dc=$graphics.GetHdc()
+                  try { $printed=[Progreso]::PrintWindow($hw,$dc,1) } finally { $graphics.ReleaseHdc($dc) }
+                  $graphics.Dispose()
+                  if ($printed) {
+                      $bmp.Save((Join-Path $env:RUNNER_TEMP 'Contabilidad-Be-R23.png'),[System.Drawing.Imaging.ImageFormat]::Png)
+                      Write-Host 'Se capturó el formulario del instalador durante la actualización.'
+                      $script:picture=$true
+                  }
+                  $bmp.Dispose()
+              } catch {Write-Warning "No se pudo obtener la vista del formulario."}
+          }
+          $applied=Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $hdr -ContentType 'application/json' -Body '{"action":"apply"}' -TimeoutSec 100
+          if (!$applied.started) { throw 'La actualización no se inició.' }
+          $active=$false
+          foreach ($i in 1..220) {
+              Start-Sleep -Seconds 2
+              Read-NativeProgress
+              try {
+                  $h=Invoke-RestMethod "$script:appUrl/health" -TimeoutSec 3
+                  if ($h.ok -and $h.sat_engine_intact -and $h.version -eq 'v169-r23') { $active=$true;break }
+              } catch {continue}
+          }
+          if (!$active -or (Get-FileHash $installed).Hash -ne $env:EXPECTED_SHA) { throw 'Falta la instalación activa de R23.' }
+          $after=Invoke-RestMethod "$script:appUrl/api/state" -TimeoutSec 60
+          if (!$after.ok -or $after.active_rfc -ne 'AAA010101AAA' -or $after.license.started -ne $priorStart -or $after.license.days -ne 30) { throw 'Falló la continuidad de los datos de prueba.' }
+          $dir=Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Contabilidad Be\Respaldos'
+          $backups=@(Get-ChildItem $dir -Filter 'Contabilidad_Be_Respaldo_TOTAL_*.cbbackup.zip')
+          $verified=$false
+          foreach ($file in $backups) {
+              $zip=[System.IO.Compression.ZipFile]::OpenRead($file.FullName)
+              try {
+                  $rd=[System.IO.StreamReader]::new($zip.GetEntry('manifest.json').Open())
+                  $meta=$rd.ReadToEnd() | ConvertFrom-Json
+                  $rd.Dispose()
+                  if ($meta.reason -eq 'antes_de_actualizar' -and $meta.restorable -and !$meta.credentials_included -and $meta.app_version -eq 'v169-r22') {
+                      $db=$zip.GetEntry('database/contador_xml_sat.sqlite3').Open()
+                      if ((Get-FileHash -InputStream $db -Algorithm SHA256).Hash -eq $meta.database_sha256) { $verified=$true }
+                      $db.Dispose()
+                  }
+              } finally { $zip.Dispose() }
+          }
+          if (!$verified) {throw 'No se pudo confirmar la integridad del respaldo previo.'}
+          Write-Host 'Actualización desde el canal real correcta. R23 activa, copia previa íntegra, RFC y demo conservados.'
+          "Se comprobó la detección y descarga desde R22, la actualización a R23 y el respaldo automático en Windows." >> $env:GITHUB_STEP_SUMMARY
+      - name: Formulario del instalador en el equipo temporal
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Progreso-instalador-R23
+          path: ${{ runner.temp }}/Contabilidad-Be-R23.png
+          if-no-files-found: warn
+          retention-days: 7
