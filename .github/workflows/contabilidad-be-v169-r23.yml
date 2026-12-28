@@ -10,7 +10,7 @@ concurrency:
 env:
   ASSET_PATH: release/contabilidad-be-v169-r23
   FILE: Contabilidad_Be_v169_R23_Windows_x64.exe
-  EXPECTED_SHA: 020173ea32cca088e74d0db37587f4f57e808c17fe82c66960a5773ebfed4876
+  EXPECTED_SHA: 38a4f1cc4b061b5de4a67967e2abad1443a3d6b30dc8b9d18162d75c22e37a4c
 jobs:
   windows:
     if: github.repository == 'zoniksr/behost-apks'
@@ -44,7 +44,7 @@ jobs:
           $root = Join-Path $env:LOCALAPPDATA 'BeHost\ContabilidadBeWeb'
           $installed = Join-Path $root 'Contabilidad_Be_Web.exe'
           $log = Join-Path $root '.install_v169_r23.tmp'
-          if ((Get-FileHash $exe -Algorithm SHA256).Hash -ne $env:EXPECTED_SHA -or (Get-Item $exe).Length -ne 8437248) { throw 'El EXE no corresponde a la entrega.' }
+          if ((Get-FileHash $exe -Algorithm SHA256).Hash -ne $env:EXPECTED_SHA -or (Get-Item $exe).Length -ne 8438784) { throw 'El EXE no corresponde a la entrega.' }
           if (Test-Path -LiteralPath $root) { throw 'Se necesita un equipo de pruebas limpio.' }
           $env:PLAYWRIGHT_SKIP_BROWSER_GC = '1'
           $env:PIP_DISABLE_PIP_VERSION_CHECK = '1'
@@ -143,7 +143,7 @@ jobs:
               if ($live.checked -and -not $live.busy) { break }
           }
           if (-not $live.checked -or $live.busy -or $live.ready) { throw 'Respuesta de actualizaciones incorrecta.' }
-          if ($live.error) { Write-Warning "El canal se encuentra temporalmente fuera de línea. $($live.error)" }
+          if ($live.error) { throw "El canal se encuentra temporalmente fuera de línea. $($live.error)" }
           else { Write-Host 'Consulta del catálogo real de GitHub correcta.' }
           $off = Invoke-RestMethod "$script:appUrl/api/updates" -Method Post -Headers $headers -ContentType 'application/json' -Body '{"action":"configure","automatic":false}'
           if ($off.automatic) { throw 'No se pudo activar el modo manual.' }
