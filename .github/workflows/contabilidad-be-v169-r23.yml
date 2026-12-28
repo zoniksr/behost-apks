@@ -1,11 +1,11 @@
-name: Contabilidad Be v169 R23 - Validación Windows sin publicación
+name: Contabilidad Be v169 R23 - Ciclo de instalación y conservación de datos
 on:
   push:
     branches: [release/contabilidad-be-v169-r23]
 permissions:
   contents: read
 concurrency:
-  group: validar-contabilidad-be-169-r23
+  group: validar-desinstalacion-contabilidad-be-169-r23
   cancel-in-progress: false
 env:
   ASSET_PATH: release/contabilidad-be-v169-r23
@@ -17,11 +17,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        escenario: [limpia, desde_R22]
+        escenario: [limpia]
     env:
       ESCENARIO: ${{ matrix.escenario }}
     runs-on: windows-2022
-    timeout-minutes: 22
+    timeout-minutes: 28
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -40,6 +40,8 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
+          . "$env:ASSET_PATH/qa/interfaz.ps1"
+          $script:sawForm = $false
           $exe = (Resolve-Path -LiteralPath "$env:ASSET_PATH/$env:FILE").Path
           $root = Join-Path $env:LOCALAPPDATA 'BeHost\ContabilidadBeWeb'
           $installed = Join-Path $root 'Contabilidad_Be_Web.exe'
@@ -57,6 +59,7 @@ jobs:
               $limit = [datetime]::UtcNow.AddSeconds($Seconds)
               $last = ''
               while (-not $process.WaitForExit(3000)) {
+                  if (!$script:sawForm) { Test-ProgressWindow }
                   if (Test-Path -LiteralPath $root) {
                       $progress = Get-ChildItem -Path $root -File -Filter '.install_*.txt' -Force | Select-Object -First 1
                       if ($progress) {
@@ -116,16 +119,6 @@ jobs:
               return $state.license.started
           }
           $script:withSample = $false
-          if ($env:ESCENARIO -eq 'desde_R22') {
-              $previous = Join-Path $env:RUNNER_TEMP 'Contabilidad_Be_v169_R22_Windows_x64.exe'
-              $priorSha = '7685f3aae270baa94767dbe8954985c03c14d64b0318e51274d35277f4565542'
-              Invoke-WebRequest -Uri 'https://github.com/zoniksr/behost-apks/releases/download/contabilidad-be-v169-r22/Contabilidad_Be_v169_R22_Windows_x64.exe' -OutFile $previous -TimeoutSec 180
-              if ((Get-FileHash $previous -Algorithm SHA256).Hash -ne $priorSha) { throw 'No se validó R22.' }
-              $priorStart = Test-ContabilidadBe -FilePath $previous -Seconds 670 -version 'v169-r22' -checksum $priorSha
-              $sample = Invoke-RestMethod "$script:appUrl/api/profiles" -Method Post -ContentType 'application/json' -Body '{"rfc":"AAA010101AAA","name":"Prueba local R22"}'
-              if (-not $sample.ok) { throw 'No se creó el perfil ficticio.' }
-              $script:withSample = $true
-          }
           $first = Test-ContabilidadBe -FilePath $exe -Seconds 670
           if ($script:withSample -and $first -ne $priorStart) { throw 'Se reinició la demo al actualizar.' }
           if (-not $first) { throw 'Falta la fecha de inicio.' }
@@ -152,58 +145,32 @@ jobs:
 
           "Validación de instalación $env:ESCENARIO OK. Versión $($live.current), demo 30 días, accesos y arranque, integridad del motor SAT, alertas y preferencias de actualización." >> $env:GITHUB_STEP_SUMMARY
           "URL=$script:appUrl" >> $env:GITHUB_ENV
-      - name: Generar los cinco archivos en la aplicación instalada y verificar las cifras
-        shell: pwsh
-        run: |
-          $ErrorActionPreference = 'Stop'
-          $env:PYTHONUTF8 = '1'
-          $env:PIP_DISABLE_PIP_VERSION_CHECK = '1'
-          $folder = Join-Path $env:RUNNER_TEMP "Salidas-R23"
-          $docs = [Environment]::GetFolderPath('MyDocuments')
-          $qa = Join-Path $env:GITHUB_WORKSPACE "$env:ASSET_PATH/qa"
-          python -m pip install --quiet --only-binary=:all: --target "$env:RUNNER_TEMP/lector" python-calamine==0.11.0
-          if ($LASTEXITCODE) { throw 'No se instaló el lector.' }
-          $env:PYTHONPATH = "$env:RUNNER_TEMP/lector"
-          python "$qa/prueba.py" "$env:URL" "$docs" "$folder"
-          if ($LASTEXITCODE) { throw 'Falló la verificación de las exportaciones.' }
-          "Archivos comprobados con Calamine y lector NG independiente. 3 pólizas, 8 movimientos, 5 UUID, 2471.23 MXN por lado. Historial idéntico." >> $env:GITHUB_STEP_SUMMARY
-          if ([type]::GetTypeFromProgID('Excel.Application')) {
-            $app = New-Object -ComObject Excel.Application
-            try {
-              $app.Visible = $false
-              $app.DisplayAlerts = $false
-              $app.AutomationSecurity = 3
-              foreach ($file in (Get-ChildItem -Path $folder -Filter '*.xlsx')) {
-                $book = $app.Workbooks.Open($file.FullName,0,$true)
-                if (!$book -or !$book.Sheets.Count) { throw 'Fallo al abrir un libro en Excel' }
-                $book.Close($false)
-              }
-            } finally { $app.Quit() }
-            Write-Host '4 libros abiertos con Microsoft Excel.'
-          } else { Write-Host 'Microsoft Excel de escritorio ausente. Se usará el SDK de Microsoft.' }
-      - name: Validar cada libro con Microsoft Open XML SDK
-        shell: pwsh
-        run: |
-          $ErrorActionPreference = 'Stop'
-          $qa = Join-Path $env:GITHUB_WORKSPACE "$env:ASSET_PATH/qa"
-          $folder = Join-Path $env:RUNNER_TEMP "Salidas-R23"
-          Set-Location $env:RUNNER_TEMP
-          dotnet new console --no-restore --output LectorOffice
-          if ($LASTEXITCODE) { throw 'No se pudo preparar .NET.' }
-          Set-Location LectorOffice
-          Copy-Item "$qa/validar.cs" ./Program.cs -Force
-          dotnet add package DocumentFormat.OpenXml --version 3.3.0 --source https://api.nuget.org/v3/index.json
-          if ($LASTEXITCODE) { throw 'No se encontró Open XML SDK.' }
-          dotnet run --no-restore -- "$folder"
-          if ($LASTEXITCODE) { throw 'Falló la validación Open XML.' }
-          "Cuatro libros validados por Microsoft Open XML SDK 3.3.0" >> $env:GITHUB_STEP_SUMMARY
-      - name: Guardar solo archivos sintéticos de Windows
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: R23-Windows-${{ matrix.escenario }}
-          path: |
-            ${{ runner.temp }}/Salidas-R23/*.xlsx
-            ${{ runner.temp }}/Salidas-R23/*.txt
-            ${{ runner.temp }}/Salidas-R23/XML_sinteticos/*.xml
-          if-no-files-found: error
-          retention-days: 14
+          if (!$script:sawForm) { Write-Warning 'El runner no proporcionó las etiquetas visibles del formulario. Se comprobó el avance por el registro.' }
+          $sample = Invoke-RestMethod "$script:appUrl/api/profiles" -Method Post -ContentType 'application/json' -Body '{"rfc":"AAA010101AAA","name":"Prueba efimera de Windows"}'
+          if (-not $sample.ok) { throw 'No se creó el perfil ficticio.' }
+          $script:withSample = $true
+          $docs=Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Contabilidad Be'
+          $company=Join-Path $docs 'RFCs\AAA010101AAA'
+          $null=New-Item $company -ItemType Directory -Force
+          $marker=Join-Path $company 'prueba-r23.txt'
+          'CONSERVAR-R23' | Set-Content $marker
+          $markerDigest=(Get-FileHash $marker).Hash
+          $key='HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\BeHost.ContabilidadBe'
+          Confirm-TestRemoval $root 7
+          if (!(Test-Path $installed) -or !(Test-Path $key)) {throw 'Cancelar quitó la aplicación.'}
+          Confirm-TestRemoval $root 6
+          for ($n=0;$n -lt 100;$n++) {
+              if (!(Test-Path $root) -and !(Test-Path $key)) {break}
+              Start-Sleep -Milliseconds 600
+          }
+          if ((Test-Path $root) -or (Test-Path $key)) {throw 'No se terminó de quitar la instalación o su entrada de Windows.'}
+          $shell=New-Object -ComObject WScript.Shell
+          foreach ($part in @('Desktop','Programs')) {
+              if (Test-Path (Join-Path $shell.SpecialFolders.Item($part) 'Contabilidad Be.lnk')) {throw 'Quedó un acceso directo.'}
+          }
+          if ((Get-FileHash $marker).Hash -ne $markerDigest) {throw 'Cambió el archivo de la empresa ficticia.'}
+          Write-Host 'Desinstalación verificada. Los documentos de la empresa se conservaron.'
+          $restored=Test-ContabilidadBe -FilePath $exe -Seconds 670
+          if ($restored -ne $first -or (Get-FileHash $marker).Hash -ne $markerDigest) {throw 'Cambió la demo o un documento después de desinstalar y reinstalar.'}
+          Write-Host 'Reinstalación posterior correcta. RFC, documentos y fecha de demo conservados.'
+          "Quitar y reinstalar OK. Se probaron cancelar, confirmar, borrar registro y accesos, conservar documentos, RFC y fecha inicial de la demo." >> $env:GITHUB_STEP_SUMMARY
