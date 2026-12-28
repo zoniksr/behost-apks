@@ -1,0 +1,90 @@
+name: Contabilidad Be R23 - Verificar ventana y recursos del instalador
+on:
+  push:
+    branches: [release/contabilidad-be-v169-r23]
+    paths: ['.github/workflows/contabilidad-be-v169-r23-ventana.yml']
+permissions:
+  contents: read
+jobs:
+  recursos:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: release/contabilidad-be-v169-r23
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Comprobar la sesión gráfica, el icono, la imagen y el avance de la R23
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Stop'
+          Add-Type -AssemblyName System.Windows.Forms
+          Add-Type -AssemblyName System.Drawing
+          $interactive=[System.Windows.Forms.SystemInformation]::UserInteractive
+          Write-Host "Escritorio de Windows interactivo = $interactive"
+          $exe=(Resolve-Path 'release/contabilidad-be-v169-r23/Contabilidad_Be_v169_R23_Windows_x64.exe').Path
+          if ((Get-FileHash $exe).Hash -ne '38a4f1cc4b061b5de4a67967e2abad1443a3d6b30dc8b9d18162d75c22e37a4c') { throw 'Cambió el instalador.' }
+          $resource=Join-Path $env:RUNNER_TEMP 'Recursos-R23'
+          $null=New-Item -ItemType Directory $resource
+          $ico=[Drawing.Icon]::ExtractAssociatedIcon($exe)
+          $ico.ToBitmap().Save((Join-Path $resource 'icono.png'),[Drawing.Imaging.ImageFormat]::Png)
+          $ico.Dispose()
+          $root=Join-Path $env:LOCALAPPDATA 'BeHost\ContabilidadBeWeb'
+          if (Test-Path $root) {throw 'No es una máquina limpia.'}
+          Add-Type -TypeDefinition @'
+          using System;
+          using System.Runtime.InteropServices;
+          public static class FormCheck {
+              [DllImport("user32.dll")] public static extern bool PrintWindow(IntPtr hwnd, IntPtr dc, uint flags);
+              [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr h);
+          }
+          '@
+          $process=Start-Process -FilePath $exe -PassThru
+          $samples=@()
+          $captured=$false
+          $last=-1
+          for ($n=0; $n -lt 550; $n++) {
+              if ($process.WaitForExit(1000)) { break }
+              if (!(Test-Path $root)) {continue}
+              $step=Get-ChildItem $root -Filter '.install_*.txt' -File -Force | Select-Object -First 1
+              if (!$step) {continue}
+              $lines=Get-Content -LiteralPath $step.FullName -Encoding UTF8 -ErrorAction SilentlyContinue
+              if ($lines.Count -ge 2 -and $last -ne $lines[0]) {
+                  $last=$lines[0]
+                  $samples+=[int]$last
+                  Write-Host "Progreso $last % - $($lines[1])"
+              }
+              if ((Test-Path ($step.FullName+'.png')) -and !(Test-Path (Join-Path $resource 'logotipo.png'))) {
+                  Copy-Item ($step.FullName+'.png') (Join-Path $resource 'logotipo.png')
+              }
+              if (!$captured) {
+                  foreach ($win in @(Get-Process powershell -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowTitle -like '*Instalando*Contabilidad Be*' })) {
+                      $hw=$win.MainWindowHandle
+                      if ($hw -eq [IntPtr]::Zero -or ![FormCheck]::IsWindowVisible($hw)) {continue}
+                      Write-Host "Ventana del instalador confirmada"
+                      $bmp=New-Object System.Drawing.Bitmap 592,355
+                      $gfx=[Drawing.Graphics]::FromImage($bmp)
+                      $dc=$gfx.GetHdc()
+                      try {$printed=[FormCheck]::PrintWindow($hw,$dc,1)} finally {$gfx.ReleaseHdc($dc)}
+                      $gfx.Dispose()
+                      if ($printed) {
+                          $bmp.Save((Join-Path $resource 'formulario.png'),[Drawing.Imaging.ImageFormat]::Png)
+                          $captured=$true
+                      }
+                      $bmp.Dispose()
+                  }
+              }
+              if ($samples.Count -ge 4 -and $n -gt 15 -and ($captured -or !$interactive -or $n -gt 60)) {break}
+          }
+          if ($samples.Count -lt 2) {throw 'Progreso insuficiente.'}
+          $img=[Drawing.Image]::FromFile((Join-Path $resource 'logotipo.png'))
+          Write-Host "Logo del instalador de $($img.Width) x $($img.Height), cambios de progreso = $($samples.Count), formulario capturado = $captured"
+          if ($img.Width -ne 192 -or $img.Height -ne 192) {throw 'Tamaño inesperado.'}
+          $img.Dispose()
+          "Windows interactivo $interactive. Logotipo y recurso de icono comprobados. Captura del formulario $captured." >> $env:GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Recursos-R23
+          path: ${{ runner.temp }}/Recursos-R23/*.png
+          retention-days: 5
