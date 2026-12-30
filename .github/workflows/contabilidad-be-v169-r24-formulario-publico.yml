@@ -1,0 +1,80 @@
+name: Contabilidad Be R24 - Observación del formulario público sin iniciar sesión
+on:
+  push:
+    branches: [qa/contabilidad-be-v169-r24]
+    paths: ['.github/workflows/contabilidad-be-v169-r24-formulario-publico.yml']
+permissions: {}
+jobs:
+  pantalla_publica:
+    runs-on: windows-2022
+    timeout-minutes: 5
+    steps:
+      - name: Consultar la pantalla pública en Edge sin datos ni envíos de acceso
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          Set-Location $env:RUNNER_TEMP
+          $env:PYTHONUTF8='1'
+          $env:PYTHONPATH=Join-Path $env:RUNNER_TEMP 'lector'
+          python -m pip install --quiet --only-binary=:all: --target $env:PYTHONPATH playwright==1.66.1
+          if ($LASTEXITCODE) { throw 'No se pudo preparar el navegador.' }
+          @'
+          """Comprobación de las pantallas públicas de CFDI. No escribir datos ni iniciar sesión."""
+          from urllib.parse import urlsplit
+          from time import monotonic
+          from playwright.sync_api import sync_playwright
+
+          def oficial(url):
+              u = urlsplit(url)
+              return (u.scheme == "https" and u.hostname in ("cfdiau.sat.gob.mx","portalcfdi.facturaelectronica.sat.gob.mx")
+                      and u.port in (None,443) and not u.username and not u.password)
+
+          def revisar(p):
+              p.set_default_timeout(6000)
+              r = p.goto("https://portalcfdi.facturaelectronica.sat.gob.mx/",wait_until="domcontentloaded",timeout=40000)
+              if not r or not r.ok or not oficial(p.url):
+                  print("SAT_PUBLICO=sin_formulario HTTP=",r.status if r else "sin respuesta")
+                  return
+              cambio = False
+              tope = monotonic()+20
+              while monotonic()<tope and oficial(p.url):
+                  for f in p.frames:
+                      if not oficial(f.url):
+                          continue
+                      try:
+                          if f.locator("input[type=password]:visible").count()!=1:
+                              continue
+                          archivos = f.locator("input[type=file]").count()
+                          rfc = f.locator("input:is([name=Ecom_User_ID],[id*=rfc i],[name*=rfc i],[placeholder*=RFC i]):visible").first
+                          if archivos:
+                              buscadores=f.get_by_text("Buscar",exact=True).count()
+                              estado="ausente" if not rfc.count() else ("editable" if rfc.is_editable() else "bloqueado")
+                              print("SAT_PUBLICO=efirma archivos=",archivos,"buscar=",buscadores,"rfc=",estado)
+                              return
+                          if not cambio:
+                              boton=f.locator(':is(button:has-text("e.firma"),a:has-text("e.firma"),input[type=button][value*="e.firma" i],input[type=submit][value*="e.firma" i],#buttonFiel,#btnFiel):visible').first
+                              if not boton.count():
+                                  continue
+                              captcha=f.locator("input:is([name*=captcha i],[id*=captcha i],[placeholder*=captcha i]):visible").count()
+                              print("SAT_PUBLICO=contrasena rfc=",rfc.count(),"campo_captcha=",captcha)
+                              cambio=True
+                              boton.click(timeout=5000)
+                              break
+                      except Exception:
+                          pass
+                  p.wait_for_timeout(700)
+              print("SAT_PUBLICO=observacion_incompleta")
+
+          if __name__=="__main__":
+              with sync_playwright() as pw:
+                  b=pw.chromium.launch(channel="msedge",headless=True)
+                  try:
+                      try:
+                          revisar(b.new_page(viewport={"width":1180,"height":760},locale="es-MX"))
+                      except Exception:
+                          print("SAT_PUBLICO=sin_respuesta_del_portal")
+                  finally:
+                      b.close()
+          '@ | Set-Content -Encoding utf8 'pantalla.py'
+          python pantalla.py
+          if ($LASTEXITCODE) { throw 'No se pudo abrir el navegador de prueba.' }
