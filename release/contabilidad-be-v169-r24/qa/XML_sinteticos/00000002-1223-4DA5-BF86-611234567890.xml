@@ -1,0 +1,6 @@
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Fecha="2026-11-02T10:12:00" Serie="A" Folio="00071" TipoDeComprobante="I" Moneda="MXN" SubTotal="1020.00" Descuento="20.00" Total="1160.00" FormaPago="03" MetodoPago="PUE">
+    <cfdi:Emisor Rfc="BBB010101BBB" Nombre="Servicios Ámbar" RegimenFiscal="601"/>
+    <cfdi:Receptor Rfc="AAA010101AAA" Nombre="Comercial Peña" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+    <cfdi:Conceptos><cfdi:Concepto ClaveProdServ="81111811" Cantidad="1" Descripcion="Servicios de ingeniería" Importe="1020.00"/></cfdi:Conceptos>
+    <cfdi:Impuestos TotalImpuestosTrasladados="160"><cfdi:Traslados><cfdi:Traslado Base="1000.00" Impuesto="002" TasaOCuota="0.160000" Importe="160.00"/></cfdi:Traslados></cfdi:Impuestos>
+    <cfdi:Complemento><tfd:TimbreFiscalDigital UUID="00000002-1223-4DA5-BF86-611234567890" FechaTimbrado="2026-11-02T10:13:00"/></cfdi:Complemento></cfdi:Comprobante>
