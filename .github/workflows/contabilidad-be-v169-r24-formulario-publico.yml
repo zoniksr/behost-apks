@@ -56,21 +56,35 @@ jobs:
                           if str(resumen) not in visto and len(visto)<5:
                               print("SAT_PUBLICO=vista",resumen)
                               visto.add(str(resumen))
-                          if f.locator("input[type=password]:visible").count()!=1:
+                          if not f.locator("input[type=password]:visible").count():
                               continue
                           archivos = f.locator("input[type=file]").count()
                           rfc = f.locator("input:is([name=Ecom_User_ID],[id*=rfc i],[name*=rfc i],[placeholder*=RFC i]):visible").first
                           if archivos:
-                              buscadores=f.get_by_text("Buscar",exact=True).count()
+                              buscadores=f.locator(':is(button,a,input[type=button],input[type=submit],label,[role=button]):visible').evaluate_all("""els=>els.filter(e=>(e.tagName==='INPUT'?e.value:e.innerText||'').trim().toLowerCase()==='buscar').length""")
+                              print("SAT_PUBLICO=controles", f.evaluate("""() => {
+                                const files=Array.from(document.querySelectorAll('input[type=file]'));
+                                const grupo=files[0].form||document;
+                                const botones=Array.from(grupo.querySelectorAll('button, a, input[type=button], input[type=submit]'));
+                                return {juntos:files.length===2 && files[0].form===files[1].form,
+                                        destinos:files.every(e=>!e.form || ['https://cfdiau.sat.gob.mx','https://portalcfdi.facturaelectronica.sat.gob.mx'].includes(new URL(e.form.action || location.href).origin)),
+                                        clave:Array.from(grupo.querySelectorAll('input[type=password]')).filter(e=>e.getClientRects().length && !e.disabled && !e.readOnly).length,
+                                        enviar:botones.some(e=>(e.tagName==='INPUT'?e.value:e.innerText||'').toLowerCase().includes('enviar')),
+                                        tipo:files.map(e=>{const t=[e.id,e.name,e.accept,e.title,e.getAttribute('aria-label'),...Array.from(e.labels||[],l=>l.textContent)].join(' ').toLowerCase();
+                                        const cer=/cert|[.]cer|x509|filecer/.test(t),key=/private|privada|llave|key/.test(t);return cer===key?'otro':cer?'cer':'key';})};
+                              }"""))
                               estado="ausente" if not rfc.count() else ("editable" if rfc.is_editable() else "bloqueado")
                               print("SAT_PUBLICO=efirma archivos=",archivos,"buscar=",buscadores,"rfc=",estado)
                               return
                           if not cambio:
                               boton=f.locator(':is(button:has-text("e.firma"),a:has-text("e.firma"),input[type=button][value*="e.firma" i],input[type=submit][value*="e.firma" i],#buttonFiel,#btnFiel):visible').first
                               if not boton.count():
+                                  if "boton" not in visto:
+                                      print("SAT_PUBLICO=cambio_no_identificado")
+                                      visto.add("boton")
                                   continue
                               captcha=f.locator("input:is([name*=captcha i],[id*=captcha i],[placeholder*=captcha i]):visible").count()
-                              print("SAT_PUBLICO=contrasena rfc=",rfc.count(),"campo_captcha=",captcha)
+                              print("SAT_PUBLICO=contrasena rfc=",rfc.count(),"campo_captcha=",captcha,"identificadores=",f.locator("input:is([name=Ecom_User_ID],[name=Ecom_Password],#Ecom_User_ID,#Ecom_Password):visible").count())
                               cambio=True
                               boton.click(timeout=5000)
                               break
