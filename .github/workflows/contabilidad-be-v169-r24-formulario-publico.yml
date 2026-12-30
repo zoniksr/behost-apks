@@ -35,13 +35,27 @@ jobs:
               if not r or not r.ok or not oficial(p.url):
                   print("SAT_PUBLICO=sin_formulario HTTP=",r.status if r else "sin respuesta")
                   return
+              print("SAT_PUBLICO=http",r.status)
               cambio = False
+              visto = set()
               tope = monotonic()+20
               while monotonic()<tope and oficial(p.url):
                   for f in p.frames:
                       if not oficial(f.url):
                           continue
                       try:
+                          resumen=f.evaluate("""() => {
+                            const texto=(document.body?.innerText||"").toLowerCase();
+                            const visibles=s=>Array.from(document.querySelectorAll(s)).filter(e=>e.getClientRects().length).length;
+                            const etiquetas=["acceso por contraseña","acceso con contraseña","rfc","captcha","e.firma","iniciar sesión","cargando","saturado","mantenimiento","servicio no disponible","error","access denied","request rejected","rejected","blocked","forbidden","no disponible","temporarily unavailable","verificando","rechazada","sesión ha expirado","no autorizado","please wait","sistema de administración"];
+                            return {pantalla:location.hostname==="cfdiau.sat.gob.mx"?"autenticacion":"portal",
+                                     formas:document.forms.length, campos:visibles("input"), clave:visibles("input[type=password]"),
+                                     archivos:document.querySelectorAll("input[type=file]").length,
+                                     avisos:etiquetas.filter(t=>texto.includes(t)),sinTexto:!texto.trim()};
+                          }""")
+                          if str(resumen) not in visto and len(visto)<5:
+                              print("SAT_PUBLICO=vista",resumen)
+                              visto.add(str(resumen))
                           if f.locator("input[type=password]:visible").count()!=1:
                               continue
                           archivos = f.locator("input[type=file]").count()
@@ -60,10 +74,12 @@ jobs:
                               cambio=True
                               boton.click(timeout=5000)
                               break
-                      except Exception:
-                          pass
+                      except Exception as exc:
+                          if type(exc).__name__ not in visto:
+                              visto.add(type(exc).__name__)
+                              print("SAT_PUBLICO=transicion",type(exc).__name__)
                   p.wait_for_timeout(700)
-              print("SAT_PUBLICO=observacion_incompleta")
+              print("SAT_PUBLICO=observacion_incompleta", "origen_oficial",oficial(p.url),"documentos",len(p.frames))
 
           if __name__=="__main__":
               with sync_playwright() as pw:
